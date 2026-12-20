@@ -10,10 +10,10 @@ away_color,home_color,season,week,notes,away_id,home_id,away_team,home_team,game
 #e6c6c7,#7cb0d3,2016,7,,98,2393,Western Kentucky,Middle Tennessee,8.83,legacy,Conference USA,Conference USA,fbs,fbs
 #f4f4f4,#e6c7b3,2018,8,,153,183,North Carolina,Syracuse,8.82,pbp,ACC,ACC,fbs,fbs
 #d3a5b1,#db93a2,2018,12,,194,120,Ohio State(9),Maryland,8.76,pbp,Big Ten,Big Ten,fbs,fbs
-#7cb0d3,#e6c6c7,2017,12,,2393,98,Middle Tennessee,Western Kentucky,8.75,legacy,Conference USA,Conference USA,fbs,fbs
 #339a72,#61a0ca,2018,5,,62,23,Hawai'i,San José State,8.75,pbp,Mountain West,Mountain West,fbs,fbs
-#cc6666,#e7c8b6,2023,11,,84,356,Indiana,Illinois,8.72,pbp,Big Ten,Big Ten,fbs,fbs
+#7cb0d3,#e6c6c7,2017,12,,2393,98,Middle Tennessee,Western Kentucky,8.75,legacy,Conference USA,Conference USA,fbs,fbs
 #d2adae,#40be99,2016,4,,309,2655,Louisiana,Tulane,8.72,pbp,Sun Belt,American Athletic,fbs,fbs
+#cc6666,#e7c8b6,2023,11,,84,356,Indiana,Illinois,8.72,pbp,Big Ten,Big Ten,fbs,fbs
 #7fa4d4,#cbbdb5,2021,11,,2305,251,Kansas,Texas,8.69,pbp,Big 12,Big 12,fbs,fbs
 #838383,#d17b7b,2016,11,,2751,2439,Wyoming,UNLV,8.68,pbp,Mountain West,Mountain West,fbs,fbs
 #cc6666,#5c81c6,2015,Bowls,new era pinstripe bowl,84,150,Indiana,Duke,8.65,pbp,Big Ten,ACC,fbs,fbs
@@ -23,9 +23,9 @@ away_color,home_color,season,week,notes,away_id,home_id,away_team,home_team,game
 #b9a0a5,#3f647f,2023,9,,30,25,USC(24),California,8.61,pbp,Pac-12,Pac-12,fbs,fbs
 #5d7193,#b9a0a5,2023,6,,12,30,Arizona,USC(9),8.61,pbp,Pac-12,Pac-12,fbs,fbs
 #5090c5,#6388cb,2015,1,,2226,202,Florida Atlantic,Tulsa,8.6,pbp,Conference USA,American Athletic,fbs,fbs
-#6095ca,#917e9c,2022,7,,235,151,Memphis,East Carolina,8.59,pbp,American Athletic,American Athletic,fbs,fbs
-#576f8c,#6f92cf,2016,5,,2649,252,Toledo,BYU,8.59,pbp,Mid-American,FBS Independents,fbs,fbs
 #ce6c81,#d17b7b,2021,1,,331,2439,Eastern Washington,UNLV,8.59,legacy,Big Sky,Mountain West,fcs,fbs
+#576f8c,#6f92cf,2016,5,,2649,252,Toledo,BYU,8.59,pbp,Mid-American,FBS Independents,fbs,fbs
+#6095ca,#917e9c,2022,7,,235,151,Memphis,East Carolina,8.59,pbp,American Athletic,American Athletic,fbs,fbs
 #c8c6c2,#6095ca,2020,7,,2116,235,UCF,Memphis,8.58,pbp,American Athletic,American Athletic,fbs,fbs
 #d6889a,#4c4c4c,2018,12,,275,2509,Wisconsin,Purdue,8.57,pbp,Big Ten,Big Ten,fbs,fbs
 #ffffff,#4078be,2022,8,,242,2348,Rice,Louisiana Tech,8.57,pbp,Conference USA,Conference USA,fbs,fbs
@@ -36,64 +36,65 @@ away_color,home_color,season,week,notes,away_id,home_id,away_team,home_team,game
 #85797a,#76d198,2025,8,,326,276,Texas State,Marshall,8.53,pbp,Sun Belt,Sun Belt,fbs,fbs
 #af5868,#935531,2022,2,,2198,189,Eastern Kentucky,Bowling Green,8.51,pbp,Atlantic Sun,Mid-American,fcs,fbs
 #57c78b,#6388cb,2026,5,,249,202,North Texas,Tulsa,8.5,pbp,American Athletic,American Athletic,fbs,fbs
-#e6c7b3,#5d7088,2026,5,,183,41,Syracuse,UConn,8.49,pbp,ACC,FBS Independents,fbs,fbs
 #5c81c6,#e3c2ab,2025,10,,150,228,Duke,Clemson,8.49,pbp,ACC,ACC,fbs,fbs
-#6388cb,#838383,2022,1,,202,2751,Tulsa,Wyoming,8.48,pbp,American Athletic,Mountain West,fbs,fbs
+#e6c7b3,#5d7088,2026,5,,183,41,Syracuse,UConn,8.49,pbp,ACC,FBS Independents,fbs,fbs
 #5c81c6,#bd3f7d,2015,8,,150,259,Duke(23),Virginia Tech,8.48,pbp,ACC,ACC,fbs,fbs
+#6388cb,#838383,2022,1,,202,2751,Tulsa,Wyoming,8.48,pbp,American Athletic,Mountain West,fbs,fbs
 #7fa4d4,#e6cab3,2026,13,,2305,197,Kansas,Oklahoma State,8.47,pbp,Big 12,Big 12,fbs,fbs
 #ce919e,#357a9e,2024,8,,167,328,New Mexico,Utah State,8.47,legacy,Mountain West,Mountain West,fbs,fbs
-#3d75b8,#85797a,2020,2,,2636,326,UTSA,Texas State,8.46,pbp,Conference USA,Sun Belt,fbs,fbs
 #cc6666,#4c4c4c,2019,14,,84,2509,Indiana,Purdue,8.46,pbp,Big Ten,Big Ten,fbs,fbs
+#3d75b8,#85797a,2020,2,,2636,326,UTSA,Texas State,8.46,pbp,Conference USA,Sun Belt,fbs,fbs
 #FFFFFF,#345b9d,2022,1,,2803,2229,Bryant,Florida International,8.46,pbp,Big South,Conference USA,fcs,fbs
-#ddb4b6,#85797a,2020,12,,2032,326,Arkansas State,Texas State,8.45,pbp,Sun Belt,Sun Belt,fbs,fbs
-#6b8bce,#b6999d,2017,2,,68,265,Boise State,Washington State(20),8.45,pbp,Mountain West,Pac-12,fbs,fbs
 #bd9fa4,#9785a6,2016,2,,8,2628,Arkansas,TCU(15),8.45,pbp,SEC,Big 12,fbs,fbs
+#6b8bce,#b6999d,2017,2,,68,265,Boise State,Washington State(20),8.45,pbp,Mountain West,Pac-12,fbs,fbs
+#ddb4b6,#85797a,2020,12,,2032,326,Arkansas State,Texas State,8.45,pbp,Sun Belt,Sun Belt,fbs,fbs
 #99a6b8,#85797a,2019,4,,2247,326,Georgia State,Texas State,8.45,legacy,Sun Belt,Sun Belt,fbs,fbs
 #3c7eb4,#ce919e,2024,14,,59,61,Georgia Tech,Georgia(6),8.44,pbp,ACC,SEC,fbs,fbs
 #b7b7b8,#6388cb,2016,6,,2567,202,SMU,Tulsa,8.43,pbp,American Athletic,American Athletic,fbs,fbs
 #4c4c4c,#a6999b,2017,2,,2294,66,Iowa,Iowa State,8.42,pbp,Big Ten,Big 12,fbs,fbs
-#b8b8b8,#f4f4f4,2021,10,,154,153,Wake Forest(10),North Carolina,8.41,pbp,ACC,ACC,fbs,fbs
+#d98c8c,#3aaf80,2026,Bowls,,2641,2390,Texas Tech(9),Miami(6),8.41,pbp,Big 12,ACC,fbs,fbs
 #e0a3ae,#5d7193,2026,11,,254,12,Utah(2),Arizona(22),8.41,pbp,Big 12,Big 12,fbs,fbs
+#b8b8b8,#f4f4f4,2021,10,,154,153,Wake Forest(10),North Carolina,8.41,pbp,ACC,ACC,fbs,fbs
 #bd9fa4,#e9e1ce,2020,14,,8,142,Arkansas,Missouri,8.39,pbp,SEC,SEC,fbs,fbs
 #357a9e,#ce919e,2023,13,,328,167,Utah State,New Mexico,8.38,legacy,Mountain West,Mountain West,fbs,fbs
 #47c27c,#bc778f,2015,9,,2483,9,Oregon,Arizona State,8.38,pbp,Pac-12,Pac-12,fbs,fbs
-#cfa0a8,#3d68b7,2016,4,,2447,6,Nicholls,South Alabama,8.37,pbp,Southland,Sun Belt,fcs,fbs
 #44699b,#cc6666,2020,8,,213,84,Penn State(8),Indiana,8.37,pbp,Big Ten,Big Ten,fbs,fbs
+#cfa0a8,#3d68b7,2016,4,,2447,6,Nicholls,South Alabama,8.37,pbp,Southland,Sun Belt,fcs,fbs
 #e6dbb3,#4b83c3,2022,13,,2026,290,App State,Georgia Southern,8.37,pbp,Sun Belt,Sun Belt,fbs,fbs
-#d37d7b,#339969,2024,3,,55,2199,Jacksonville State,Eastern Michigan,8.35,pbp,Conference USA,Mid-American,fbs,fbs
 #bd9fa4,#707987,2015,10,,8,145,Arkansas,Ole Miss(19),8.35,pbp,SEC,SEC,fbs,fbs
+#d37d7b,#339969,2024,3,,55,2199,Jacksonville State,Eastern Michigan,8.35,pbp,Conference USA,Mid-American,fbs,fbs
 #f4f4f4,#e6dbb3,2022,1,,153,2026,North Carolina,App State,8.35,pbp,ACC,Sun Belt,fbs,fbs
-#357a9e,#b8b8b8,2019,1,,328,154,Utah State,Wake Forest,8.34,pbp,Mountain West,ACC,fbs,fbs
-#3c73b2,#bc778f,2015,Bowls,motel 6 cactus bowl,277,9,West Virginia,Arizona State,8.34,pbp,Big 12,Pac-12,fbs,fbs
 #d3a5b1,#ce919e,2022,Bowls,cfp semifinal at the chick-fil-a peach bowl,194,61,Ohio State(4),Georgia(1),8.34,pbp,Big Ten,SEC,fbs,fbs
-#d98c8c,#75807c,2019,7,,2641,239,Texas Tech,Baylor(22),8.33,pbp,Big 12,Big 12,fbs,fbs
-#e6cab3,#a6999b,2026,9,,197,66,Oklahoma State(24),Iowa State,8.33,pbp,Big 12,Big 12,fbs,fbs
-#e6ccb3,#3c7eb4,2017,1,,2633,59,Tennessee(25),Georgia Tech,8.33,pbp,SEC,ACC,fbs,fbs
+#3c73b2,#bc778f,2015,Bowls,motel 6 cactus bowl,277,9,West Virginia,Arizona State,8.34,pbp,Big 12,Pac-12,fbs,fbs
+#357a9e,#b8b8b8,2019,1,,328,154,Utah State,Wake Forest,8.34,pbp,Mountain West,ACC,fbs,fbs
 #3f7fbd,#ad9a9d,2020,6,,221,103,Pittsburgh,Boston College,8.33,pbp,ACC,ACC,fbs,fbs
+#e6ccb3,#3c7eb4,2017,1,,2633,59,Tennessee(25),Georgia Tech,8.33,pbp,SEC,ACC,fbs,fbs
+#d98c8c,#75807c,2019,7,,2641,239,Texas Tech,Baylor(22),8.33,pbp,Big 12,Big 12,fbs,fbs
 #47c27c,#3f647f,2016,8,,2483,25,Oregon,California,8.33,pbp,Pac-12,Pac-12,fbs,fbs
+#e6cab3,#a6999b,2026,9,,197,66,Oklahoma State(24),Iowa State,8.33,pbp,Big 12,Big 12,fbs,fbs
 #5d7088,#cbbdb5,2016,1,,87,251,Notre Dame(10),Texas,8.32,pbp,FBS Independents,Big 12,fbs,fbs
+#3d75b8,#359f7d,2022,10,,2636,5,UTSA,UAB,8.31,legacy,Conference USA,Conference USA,fbs,fbs
 #af3a3a,#5d7088,2025,3,,245,87,Texas A&M(16),Notre Dame(8),8.31,pbp,SEC,FBS Independents,fbs,fbs
 #b48686,#adb8c1,2020,16,,24,26,Stanford,UCLA,8.31,pbp,Pac-12,Pac-12,fbs,fbs
+#ce919e,#e6ccb3,2025,3,,61,2633,Georgia(6),Tennessee(15),8.31,pbp,SEC,SEC,fbs,fbs
 #885caf,#75807c,2025,6,,2306,239,Kansas State,Baylor,8.31,pbp,Big 12,Big 12,fbs,fbs
 #cfbdbf,#d98c8c,2022,2,,248,2641,Houston(25),Texas Tech,8.31,pbp,American Athletic,Big 12,fbs,fbs
-#ce919e,#e6ccb3,2025,3,,61,2633,Georgia(6),Tennessee(15),8.31,pbp,SEC,SEC,fbs,fbs
-#3d75b8,#359f7d,2022,10,,2636,5,UTSA,UAB,8.31,legacy,Conference USA,Conference USA,fbs,fbs
-#b8b8b8,#af3a3a,2017,Bowls,,154,245,Wake Forest,Texas A&M,8.3,pbp,ACC,SEC,fbs,fbs
-#dc9797,#6f7cc9,2024,12,,2050,2084,Ball State,Buffalo,8.3,pbp,Mid-American,Mid-American,fbs,fbs
-#6e6e6e,#d2adae,2017,4,,2433,309,UL Monroe,Louisiana,8.3,pbp,Sun Belt,Sun Belt,fbs,fbs
 #bd9fa4,#707987,2021,6,,8,145,Arkansas(13),Ole Miss(17),8.3,pbp,SEC,SEC,fbs,fbs
-#e6ccb3,#b57f81,2015,3,,2638,166,UTEP,New Mexico State,8.3,pbp,Conference USA,Sun Belt,fbs,fbs
+#b8b8b8,#af3a3a,2017,Bowls,,154,245,Wake Forest,Texas A&M,8.3,pbp,ACC,SEC,fbs,fbs
 #6388cb,#b7b7b8,2019,6,,202,2567,Tulsa,SMU(24),8.3,pbp,American Athletic,American Athletic,fbs,fbs
-#bca0a5,#3c73b2,2018,13,,201,277,Oklahoma(6),West Virginia(12),8.29,pbp,Big 12,Big 12,fbs,fbs
+#dc9797,#6f7cc9,2024,12,,2050,2084,Ball State,Buffalo,8.3,pbp,Mid-American,Mid-American,fbs,fbs
+#e6ccb3,#b57f81,2015,3,,2638,166,UTEP,New Mexico State,8.3,pbp,Conference USA,Sun Belt,fbs,fbs
+#6e6e6e,#d2adae,2017,4,,2433,309,UL Monroe,Louisiana,8.3,pbp,Sun Belt,Sun Belt,fbs,fbs
 #dd9da6,#6388cb,2016,13,,2132,202,Cincinnati,Tulsa,8.29,pbp,American Athletic,American Athletic,fbs,fbs
 #adb8c1,#6095ca,2017,3,,26,235,UCLA(25),Memphis,8.29,pbp,Pac-12,American Athletic,fbs,fbs
-#9785a6,#d98c8c,2015,4,,2628,2641,TCU(3),Texas Tech,8.28,pbp,Big 12,Big 12,fbs,fbs
-#bd9099,#e6ccb3,2022,7,,333,2633,Alabama(3),Tennessee(6),8.28,pbp,SEC,SEC,fbs,fbs
-#c24a54,#707987,2018,10,,2579,145,South Carolina,Ole Miss,8.28,pbp,SEC,SEC,fbs,fbs
+#bca0a5,#3c73b2,2018,13,,201,277,Oklahoma(6),West Virginia(12),8.29,pbp,Big 12,Big 12,fbs,fbs
 #76d198,#7cb0d3,2015,10,,276,2393,Marshall,Middle Tennessee,8.28,legacy,Conference USA,Conference USA,fbs,fbs
+#bd9099,#e6ccb3,2022,7,,333,2633,Alabama(3),Tennessee(6),8.28,pbp,SEC,SEC,fbs,fbs
 #6388cb,#dc97a7,2016,4,,202,278,Tulsa,Fresno State,8.28,pbp,American Athletic,Mountain West,fbs,fbs
-#868686,#dc9797,2018,12,,2711,2050,Western Michigan,Ball State,8.27,pbp,Mid-American,Mid-American,fbs,fbs
+#9785a6,#d98c8c,2015,4,,2628,2641,TCU(3),Texas Tech,8.28,pbp,Big 12,Big 12,fbs,fbs
+#c24a54,#707987,2018,10,,2579,145,South Carolina,Ole Miss,8.28,pbp,SEC,SEC,fbs,fbs
 #bd9099,#3d77b8,2019,14,,333,2,Alabama(5),Auburn(16),8.27,pbp,SEC,SEC,fbs,fbs
+#868686,#dc9797,2018,12,,2711,2050,Western Michigan,Ball State,8.27,pbp,Mid-American,Mid-American,fbs,fbs
 #d17b7b,#cf6e75,2025,4,,2439,193,UNLV,Miami (OH),8.26,pbp,Mountain West,Mid-American,fbs,fbs
 #bd9fa4,#6f82cf,2023,10,,8,57,Arkansas,Florida,8.26,pbp,SEC,SEC,fbs,fbs
 #6095ca,#c8c6c2,2017,14,,235,2116,Memphis(16),UCF(12),8.25,pbp,American Athletic,American Athletic,fbs,fbs
@@ -101,296 +102,295 @@ away_color,home_color,season,week,notes,away_id,home_id,away_team,home_team,game
 #3d68b7,#85797a,2021,6,,6,326,South Alabama,Texas State,8.25,legacy,Sun Belt,Sun Belt,fbs,fbs
 #b7b7b8,#40be99,2020,7,,2567,2655,SMU(17),Tulane,8.24,pbp,American Athletic,American Athletic,fbs,fbs
 #57c78b,#3d75b8,2026,14,american championship,249,2636,North Texas,UTSA,8.24,pbp,American Athletic,American Athletic,fbs,fbs
-#3f7fbd,#576f8c,2024,Bowls,gameabove sports bowl,221,2649,Pittsburgh,Toledo,8.23,legacy,ACC,Mid-American,fbs,fbs
-#75807c,#cbbdb5,2016,9,,239,251,Baylor(8),Texas,8.23,pbp,Big 12,Big 12,fbs,fbs
-#6f82cf,#c24a54,2023,7,,57,2579,Florida,South Carolina,8.23,pbp,SEC,SEC,fbs,fbs
 #40be99,#b9a0a5,2022,Bowls,goodyear cotton bowl classic,2655,30,Tulane(9),USC(12),8.23,pbp,American Athletic,Pac-12,fbs,fbs
 #5c81c6,#f4f4f4,2023,11,,150,153,Duke,North Carolina(24),8.23,pbp,ACC,ACC,fbs,fbs
-#6989c7,#f0e8d6,2026,10,,48,338,Delaware,Kennesaw State,8.23,pbp,Conference USA,Conference USA,fbs,fbs
+#6f82cf,#c24a54,2023,7,,57,2579,Florida,South Carolina,8.23,pbp,SEC,SEC,fbs,fbs
 #4fb885,#99a6b8,2022,3,,2429,2247,Charlotte,Georgia State,8.23,pbp,Conference USA,Sun Belt,fbs,fbs
-#da8f8f,#a4a4a4,2018,7,,158,77,Nebraska,Northwestern,8.22,pbp,Big Ten,Big Ten,fbs,fbs
+#6989c7,#f0e8d6,2026,10,,48,338,Delaware,Kennesaw State,8.23,pbp,Conference USA,Conference USA,fbs,fbs
+#3f7fbd,#576f8c,2024,Bowls,gameabove sports bowl,221,2649,Pittsburgh,Toledo,8.23,legacy,ACC,Mid-American,fbs,fbs
+#75807c,#cbbdb5,2016,9,,239,251,Baylor(8),Texas,8.23,pbp,Big 12,Big 12,fbs,fbs
 #cc7a91,#576f8c,2026,3,,218,2649,Temple,Toledo,8.22,pbp,American Athletic,Mid-American,fbs,fbs
-#f2f2f2,#47c27c,2016,4,,38,2483,Colorado,Oregon,8.22,pbp,Pac-12,Pac-12,fbs,fbs
 #838383,#ce919e,2024,10,,2751,167,Wyoming,New Mexico,8.22,pbp,Mountain West,Mountain West,fbs,fbs
-#7b7b7b,#da8f8f,2015,10,,127,158,Michigan State(6),Nebraska,8.21,pbp,Big Ten,Big Ten,fbs,fbs
+#da8f8f,#a4a4a4,2018,7,,158,77,Nebraska,Northwestern,8.22,pbp,Big Ten,Big Ten,fbs,fbs
+#f2f2f2,#47c27c,2016,4,,38,2483,Colorado,Oregon,8.22,pbp,Pac-12,Pac-12,fbs,fbs
 #e1bbbf,#dc9797,2022,5,,2459,2050,Northern Illinois,Ball State,8.21,legacy,Mid-American,Mid-American,fbs,fbs
 #e1bbbf,#838383,2016,1,,2459,2751,Northern Illinois,Wyoming,8.21,pbp,Mid-American,Mountain West,fbs,fbs
+#7b7b7b,#da8f8f,2015,10,,127,158,Michigan State(6),Nebraska,8.21,pbp,Big Ten,Big Ten,fbs,fbs
+#d98c8c,#39aa8c,2017,Bowls,birmingham bowl,2641,58,Texas Tech,South Florida(21),8.21,pbp,Big 12,American Athletic,fbs,fbs
 #76d198,#9156c7,2024,14,,276,256,Marshall,James Madison,8.21,legacy,Sun Belt,Sun Belt,fbs,fbs
 #e9e1ce,#bd9fa4,2017,13,,142,8,Missouri,Arkansas,8.21,pbp,SEC,SEC,fbs,fbs
-#d98c8c,#39aa8c,2017,Bowls,birmingham bowl,2641,58,Texas Tech,South Florida(21),8.21,pbp,Big 12,American Athletic,fbs,fbs
-#e6dbb3,#6e6e6e,2023,5,,2026,2433,App State,UL Monroe,8.2,pbp,Sun Belt,Sun Belt,fbs,fbs
 #e6cab3,#9785a6,2022,7,,197,2628,Oklahoma State(8),TCU(13),8.2,pbp,Big 12,Big 12,fbs,fbs
+#e6dbb3,#6e6e6e,2023,5,,2026,2433,App State,UL Monroe,8.2,pbp,Sun Belt,Sun Belt,fbs,fbs
 #7cb0d3,#ffffff,2020,8,,2393,242,Middle Tennessee,Rice,8.2,pbp,Conference USA,Conference USA,fbs,fbs
 #978da5,#707987,2023,5,,99,145,LSU(13),Ole Miss(20),8.19,pbp,SEC,SEC,fbs,fbs
 #707987,#6b8bce,2020,5,,145,96,Ole Miss,Kentucky,8.18,pbp,SEC,SEC,fbs,fbs
+#bc778f,#3f647f,2015,13,,9,25,Arizona State,California,8.17,pbp,Pac-12,Pac-12,fbs,fbs
+#b9a0a5,#44699b,2016,Bowls,rose bowl game pres. by northwestern mutual,30,213,USC(3),Penn State(7),8.17,pbp,Pac-12,Big Ten,fbs,fbs
+#5d7193,#3f647f,2017,8,,12,25,Arizona,California,8.17,pbp,Pac-12,Pac-12,fbs,fbs
+#9156c7,#b7b7b8,2015,4,,256,2567,James Madison,SMU,8.17,pbp,CAA,American Athletic,fcs,fbs
 #dc97a7,#adb8c1,2021,3,,278,26,Fresno State,UCLA(13),8.17,pbp,Mountain West,Pac-12,fbs,fbs
 #adb8c1,#b6999d,2019,4,,26,265,UCLA,Washington State(19),8.17,pbp,Pac-12,Pac-12,fbs,fbs
-#dc9797,#b7949a,2026,10,,2050,113,Ball State,Massachusetts,8.17,pbp,Mid-American,Mid-American,fbs,fbs
-#bc778f,#3f647f,2015,13,,9,25,Arizona State,California,8.17,pbp,Pac-12,Pac-12,fbs,fbs
-#5d7193,#3f647f,2017,8,,12,25,Arizona,California,8.17,pbp,Pac-12,Pac-12,fbs,fbs
-#b9a0a5,#44699b,2016,Bowls,rose bowl game pres. by northwestern mutual,30,213,USC(3),Penn State(7),8.17,pbp,Pac-12,Big Ten,fbs,fbs
 #885caf,#cbbdb5,2017,6,,2306,251,Kansas State,Texas,8.17,pbp,Big 12,Big 12,fbs,fbs
-#9156c7,#b7b7b8,2015,4,,256,2567,James Madison,SMU,8.17,pbp,CAA,American Athletic,fcs,fbs
+#dc9797,#b7949a,2026,10,,2050,113,Ball State,Massachusetts,8.17,pbp,Mid-American,Mid-American,fbs,fbs
 #a75a7c,#dc97a7,2019,2,,135,278,Minnesota,Fresno State,8.16,pbp,Big Ten,Mountain West,fbs,fbs
-#4e6192,#f4ebe0,2022,1,,2335,2572,Liberty,Southern Miss,8.16,pbp,FBS Independents,Sun Belt,fbs,fbs
 #cfbdbf,#75807c,2023,10,,248,239,Houston,Baylor,8.16,legacy,Big 12,Big 12,fbs,fbs
 #5096c4,#d17b7b,2025,7,,2005,2439,Air Force,UNLV,8.16,pbp,Mountain West,Mountain West,fbs,fbs
 #a4a4a4,#d98c8c,2024,1,,2000,2641,Abilene Christian,Texas Tech,8.16,pbp,UAC,Big 12,fcs,fbs
-#6388cb,#576f8c,2017,3,,202,2649,Tulsa,Toledo,8.15,pbp,American Athletic,Mid-American,fbs,fbs
-#47c27c,#b6999d,2022,4,,2483,265,Oregon(15),Washington State,8.15,pbp,Pac-12,Pac-12,fbs,fbs
+#4e6192,#f4ebe0,2022,1,,2335,2572,Liberty,Southern Miss,8.16,pbp,FBS Independents,Sun Belt,fbs,fbs
 #3974ac,#d5a6af,2020,12,,130,164,Michigan,Rutgers,8.15,pbp,Big Ten,Big Ten,fbs,fbs
-#868686,#cf6e75,2018,5,,2711,193,Western Michigan,Miami (OH),8.14,pbp,Mid-American,Mid-American,fbs,fbs
+#47c27c,#b6999d,2022,4,,2483,265,Oregon(15),Washington State,8.15,pbp,Pac-12,Pac-12,fbs,fbs
+#6388cb,#576f8c,2017,3,,202,2649,Tulsa,Toledo,8.15,pbp,American Athletic,Mid-American,fbs,fbs
 #339a72,#6f92cf,2019,Bowls,sofi hawai'i bowl,62,252,Hawai'i,BYU,8.14,legacy,Mountain West,FBS Independents,fbs,fbs
+#868686,#cf6e75,2018,5,,2711,193,Western Michigan,Miami (OH),8.14,pbp,Mid-American,Mid-American,fbs,fbs
 #c8c6c2,#a6999b,2024,8,,2116,66,UCF,Iowa State(9),8.14,pbp,Big 12,Big 12,fbs,fbs
-#cc6666,#db93a2,2017,9,,84,120,Indiana,Maryland,8.13,pbp,Big Ten,Big Ten,fbs,fbs
-#e3c2ab,#a0a0a0,2016,9,,228,52,Clemson(3),Florida State(12),8.13,pbp,ACC,ACC,fbs,fbs
 #848484,#d88a96,2021,6,,258,97,Virginia,Louisville,8.13,pbp,ACC,ACC,fbs,fbs
-#c8c6c2,#3f7fbd,2019,4,,2116,221,UCF(15),Pittsburgh,8.13,pbp,American Athletic,ACC,fbs,fbs
+#e3c2ab,#a0a0a0,2016,9,,228,52,Clemson(3),Florida State(12),8.13,pbp,ACC,ACC,fbs,fbs
 #5096c4,#3f78bc,2021,12,,2005,2440,Air Force,Nevada,8.13,pbp,Mountain West,Mountain West,fbs,fbs
-#3c73b2,#cfbdbf,2023,7,,277,248,West Virginia,Houston,8.12,pbp,Big 12,Big 12,fbs,fbs
+#c8c6c2,#3f7fbd,2019,4,,2116,221,UCF(15),Pittsburgh,8.13,pbp,American Athletic,ACC,fbs,fbs
+#cc6666,#db93a2,2017,9,,84,120,Indiana,Maryland,8.13,pbp,Big Ten,Big Ten,fbs,fbs
 #b9a0a5,#e0a3ae,2022,7,,30,254,USC(7),Utah(20),8.12,pbp,Pac-12,Pac-12,fbs,fbs
 #e1bbbf,#c0437e,2021,8,,2459,2117,Northern Illinois,Central Michigan,8.12,pbp,Mid-American,Mid-American,fbs,fbs
-#d5a6af,#cc6666,2015,7,,164,84,Rutgers,Indiana,8.11,pbp,Big Ten,Big Ten,fbs,fbs
-#339969,#576f8c,2021,10,,2199,2649,Eastern Michigan,Toledo,8.11,pbp,Mid-American,Mid-American,fbs,fbs
+#3c73b2,#cfbdbf,2023,7,,277,248,West Virginia,Houston,8.12,pbp,Big 12,Big 12,fbs,fbs
 #917e9c,#6095ca,2021,11,,151,235,East Carolina,Memphis,8.11,pbp,American Athletic,American Athletic,fbs,fbs
-#e6c7b3,#d17b7b,2024,6,,183,2439,Syracuse,UNLV(25),8.1,pbp,ACC,Mountain West,fbs,fbs
-#885caf,#d98c8c,2017,10,,2306,2641,Kansas State,Texas Tech,8.1,legacy,Big 12,Big 12,fbs,fbs
-#dc9797,#935531,2026,7,,2050,189,Ball State,Bowling Green,8.1,pbp,Mid-American,Mid-American,fbs,fbs
-#b8b8b8,#4c4c4c,2026,2,,154,2509,Wake Forest,Purdue,8.1,pbp,ACC,Big Ten,fbs,fbs
+#339969,#576f8c,2021,10,,2199,2649,Eastern Michigan,Toledo,8.11,pbp,Mid-American,Mid-American,fbs,fbs
+#d5a6af,#cc6666,2015,7,,164,84,Rutgers,Indiana,8.11,pbp,Big Ten,Big Ten,fbs,fbs
 #7fa4d4,#bd9fa4,2022,Bowls,autozone liberty bowl,2305,8,Kansas,Arkansas,8.1,pbp,Big 12,SEC,fbs,fbs
+#885caf,#d98c8c,2017,10,,2306,2641,Kansas State,Texas Tech,8.1,legacy,Big 12,Big 12,fbs,fbs
+#b8b8b8,#4c4c4c,2026,2,,154,2509,Wake Forest,Purdue,8.1,pbp,ACC,Big Ten,fbs,fbs
+#dc9797,#935531,2026,7,,2050,189,Ball State,Bowling Green,8.1,pbp,Mid-American,Mid-American,fbs,fbs
+#e6c7b3,#d17b7b,2024,6,,183,2439,Syracuse,UNLV(25),8.1,pbp,ACC,Mountain West,fbs,fbs
 #d98c8c,#9785a6,2024,9,,2641,2628,Texas Tech,TCU,8.09,pbp,Big 12,Big 12,fbs,fbs
 #76d198,#d2adae,2025,5,,276,309,Marshall,Louisiana,8.09,pbp,Sun Belt,Sun Belt,fbs,fbs
 #3d77b8,#4fb885,2026,1,,2643,2429,The Citadel,Charlotte,8.09,pbp,Southern,American Athletic,fcs,fbs
-#3aaf80,#3f647f,2024,6,,2390,25,Miami(8),California,8.08,pbp,ACC,ACC,fbs,fbs
-#b9a0a5,#adb8c1,2022,12,,30,26,USC(7),UCLA(16),8.08,pbp,Pac-12,Pac-12,fbs,fbs
-#ce919e,#bca0a5,2017,Bowls,rose bowl game presented by northwestern mutual - cfp semifinal,61,201,Georgia(2),Oklahoma(3),8.08,pbp,SEC,Big 12,fbs,fbs
-#c0437e,#dc9797,2019,12,,2117,2050,Central Michigan,Ball State,8.08,pbp,Mid-American,Mid-American,fbs,fbs
 #75807c,#3c73b2,2022,7,,239,277,Baylor,West Virginia,8.08,pbp,Big 12,Big 12,fbs,fbs
+#ce919e,#bca0a5,2017,Bowls,rose bowl game presented by northwestern mutual - cfp semifinal,61,201,Georgia(2),Oklahoma(3),8.08,pbp,SEC,Big 12,fbs,fbs
+#b9a0a5,#adb8c1,2022,12,,30,26,USC(7),UCLA(16),8.08,pbp,Pac-12,Pac-12,fbs,fbs
+#3aaf80,#3f647f,2024,6,,2390,25,Miami(8),California,8.08,pbp,ACC,ACC,fbs,fbs
+#c0437e,#dc9797,2019,12,,2117,2050,Central Michigan,Ball State,8.08,pbp,Mid-American,Mid-American,fbs,fbs
 #3f7fbd,#adb8c1,2022,Bowls,tony the tiger sun bowl,221,26,Pittsburgh(22),UCLA(21),8.07,pbp,ACC,Pac-12,fbs,fbs
-#978da5,#6b8bce,2026,6,,99,96,LSU(10),Kentucky,8.07,pbp,SEC,SEC,fbs,fbs
 #a6999b,#3aaf80,2024,Bowls,pop-tarts bowl,66,2390,Iowa State(15),Miami(18),8.07,pbp,Big 12,ACC,fbs,fbs
+#978da5,#6b8bce,2026,6,,99,96,LSU(10),Kentucky,8.07,pbp,SEC,SEC,fbs,fbs
+#e0a3ae,#cfa0a8,2021,3,,254,21,Utah,San Diego State,8.06,pbp,Pac-12,Mountain West,fbs,fbs
+#61a0ca,#d17b7b,2019,13,,23,2439,San José State,UNLV,8.06,pbp,Mountain West,Mountain West,fbs,fbs
 #cfbdbf,#3d75b8,2022,1,,248,2636,Houston(24),UTSA,8.06,pbp,American Athletic,Conference USA,fbs,fbs
 #5096c4,#3f78bc,2026,4,,2005,2440,Air Force,Nevada,8.06,pbp,Mountain West,Mountain West,fbs,fbs
-#61a0ca,#d17b7b,2019,13,,23,2439,San José State,UNLV,8.06,pbp,Mountain West,Mountain West,fbs,fbs
 #bd9099,#978da5,2022,10,,333,99,Alabama(6),LSU(15),8.06,pbp,SEC,SEC,fbs,fbs
-#e0a3ae,#cfa0a8,2021,3,,254,21,Utah,San Diego State,8.06,pbp,Pac-12,Mountain West,fbs,fbs
-#cbbdb5,#d98c8c,2022,4,,251,2641,Texas(22),Texas Tech,8.05,pbp,Big 12,Big 12,fbs,fbs
 #6e6e6e,#f2f2f2,2021,10,,204,38,Oregon State,Colorado,8.05,pbp,Pac-12,Pac-12,fbs,fbs
+#cbbdb5,#d98c8c,2022,4,,251,2641,Texas(22),Texas Tech,8.05,pbp,Big 12,Big 12,fbs,fbs
+#cc7a91,#6388cb,2025,9,,218,202,Temple,Tulsa,8.04,pbp,American Athletic,American Athletic,fbs,fbs
 #d07980,#4abfc2,2019,10,,2653,324,Troy,Coastal Carolina,8.04,pbp,Sun Belt,Sun Belt,fbs,fbs
 #48619a,#345b9d,2024,4,,2405,2229,Monmouth,Florida International,8.04,pbp,CAA,Conference USA,fcs,fbs
 #cfbdbf,#ffffff,2023,2,,248,242,Houston,Rice,8.04,pbp,Big 12,American Athletic,fbs,fbs
 #d37d7b,#8e8e8e,2026,2,,55,195,Jacksonville State,Ohio,8.04,pbp,Conference USA,Mid-American,fbs,fbs
-#cc7a91,#6388cb,2025,9,,218,202,Temple,Tulsa,8.04,pbp,American Athletic,American Athletic,fbs,fbs
 #885caf,#e0a3ae,2025,13,,2306,254,Kansas State,Utah(13),8.03,pbp,Big 12,Big 12,fbs,fbs
 #e6ccb3,#3d75b8,2016,8,,2638,2636,UTEP,UTSA,8.03,legacy,Conference USA,Conference USA,fbs,fbs
-#885caf,#e6cab3,2015,5,,2306,197,Kansas State,Oklahoma State(20),8.02,pbp,Big 12,Big 12,fbs,fbs
-#b57f81,#ce919e,2019,4,,166,167,New Mexico State,New Mexico,8.02,pbp,FBS Independents,Mountain West,fbs,fbs
-#dc9797,#c0437e,2024,4,,2050,2117,Ball State,Central Michigan,8.02,pbp,Mid-American,Mid-American,fbs,fbs
-#4078be,#ffffff,2021,13,,2348,242,Louisiana Tech,Rice,8.02,pbp,Conference USA,Conference USA,fbs,fbs
-#d37d7b,#d2adae,2023,Bowls,r+l carriers new orleans bowl,55,309,Jacksonville State,Louisiana,8.02,pbp,Conference USA,Sun Belt,fbs,fbs
-#357a9e,#5096c4,2021,3,,328,2005,Utah State,Air Force,8.02,pbp,Mountain West,Mountain West,fbs,fbs
-#85797a,#6b8bce,2026,9,,326,68,Texas State,Boise State(20),8.02,pbp,Pac-12,Pac-12,fbs,fbs
 #359f7d,#57c78b,2023,13,,5,249,UAB,North Texas,8.02,pbp,American Athletic,American Athletic,fbs,fbs
+#d37d7b,#d2adae,2023,Bowls,r+l carriers new orleans bowl,55,309,Jacksonville State,Louisiana,8.02,pbp,Conference USA,Sun Belt,fbs,fbs
 #af3a3a,#adb8c1,2017,1,,245,26,Texas A&M,UCLA,8.02,pbp,SEC,Pac-12,fbs,fbs
+#885caf,#e6cab3,2015,5,,2306,197,Kansas State,Oklahoma State(20),8.02,pbp,Big 12,Big 12,fbs,fbs
+#357a9e,#5096c4,2021,3,,328,2005,Utah State,Air Force,8.02,pbp,Mountain West,Mountain West,fbs,fbs
+#b57f81,#ce919e,2019,4,,166,167,New Mexico State,New Mexico,8.02,pbp,FBS Independents,Mountain West,fbs,fbs
 #4078be,#885caf,2015,3,,2348,2306,Louisiana Tech,Kansas State,8.02,pbp,Conference USA,Big 12,fbs,fbs
-#868686,#3f7fbd,2021,3,,2711,221,Western Michigan,Pittsburgh,8.01,pbp,Mid-American,ACC,fbs,fbs
+#4078be,#ffffff,2021,13,,2348,242,Louisiana Tech,Rice,8.02,pbp,Conference USA,Conference USA,fbs,fbs
+#dc9797,#c0437e,2024,4,,2050,2117,Ball State,Central Michigan,8.02,pbp,Mid-American,Mid-American,fbs,fbs
+#85797a,#6b8bce,2026,9,,326,68,Texas State,Boise State(20),8.02,pbp,Pac-12,Pac-12,fbs,fbs
 #4c85c3,#3e72b9,2025,12,,2309,2006,Kent State,Akron,8.01,pbp,Mid-American,Mid-American,fbs,fbs
-#dd9da6,#3c73b2,2026,7,,2132,277,Cincinnati,West Virginia,8.01,pbp,Big 12,Big 12,fbs,fbs
-#6095ca,#935531,2015,3,,235,189,Memphis,Bowling Green,8.01,pbp,American Athletic,Mid-American,fbs,fbs
-#cbbdb5,#d98c8c,2020,4,,251,2641,Texas(8),Texas Tech,8.01,pbp,Big 12,Big 12,fbs,fbs
-#ce919e,#e9e1ce,2016,3,,61,142,Georgia(16),Missouri,8.01,pbp,SEC,SEC,fbs,fbs
-#ffffff,#5090c5,2026,8,,242,2226,Rice,Florida Atlantic,8.01,pbp,American Athletic,American Athletic,fbs,fbs
 #3c7eb4,#bd3f7d,2022,10,,59,259,Georgia Tech,Virginia Tech,8.01,pbp,ACC,ACC,fbs,fbs
-#828282,#6e6e6e,2024,6,,36,204,Colorado State,Oregon State,8.0,pbp,Mountain West,Pac-12,fbs,fbs
-#b8b8b8,#e6c7b3,2021,6,,154,183,Wake Forest(19),Syracuse,8.0,pbp,ACC,ACC,fbs,fbs
+#6095ca,#935531,2015,3,,235,189,Memphis,Bowling Green,8.01,pbp,American Athletic,Mid-American,fbs,fbs
+#ce919e,#e9e1ce,2016,3,,61,142,Georgia(16),Missouri,8.01,pbp,SEC,SEC,fbs,fbs
+#dd9da6,#3c73b2,2026,7,,2132,277,Cincinnati,West Virginia,8.01,pbp,Big 12,Big 12,fbs,fbs
+#ffffff,#5090c5,2026,8,,242,2226,Rice,Florida Atlantic,8.01,pbp,American Athletic,American Athletic,fbs,fbs
+#cbbdb5,#d98c8c,2020,4,,251,2641,Texas(8),Texas Tech,8.01,pbp,Big 12,Big 12,fbs,fbs
+#868686,#3f7fbd,2021,3,,2711,221,Western Michigan,Pittsburgh,8.01,pbp,Mid-American,ACC,fbs,fbs
+#b48686,#f2f2f2,2023,7,,24,38,Stanford,Colorado,8.0,pbp,Pac-12,Pac-12,fbs,fbs
+#44699b,#d3a5b1,2017,9,,213,194,Penn State(2),Ohio State(6),8.0,pbp,Big Ten,Big Ten,fbs,fbs
 #cbbdb5,#937a7f,2025,9,,251,344,Texas(22),Mississippi State,8.0,pbp,SEC,SEC,fbs,fbs
 #f4f4f4,#5c81c6,2022,7,,153,150,North Carolina,Duke,8.0,pbp,ACC,ACC,fbs,fbs
-#44699b,#d3a5b1,2017,9,,213,194,Penn State(2),Ohio State(6),8.0,pbp,Big Ten,Big Ten,fbs,fbs
+#828282,#6e6e6e,2024,6,,36,204,Colorado State,Oregon State,8.0,pbp,Mountain West,Pac-12,fbs,fbs
 #828282,#5096c4,2016,11,,36,2005,Colorado State,Air Force,8.0,legacy,Mountain West,Mountain West,fbs,fbs
-#b48686,#f2f2f2,2023,7,,24,38,Stanford,Colorado,8.0,pbp,Pac-12,Pac-12,fbs,fbs
-#cbb4b7,#76d198,2026,4,,2241,276,Gardner-Webb,Marshall,7.99,pbp,OVC,Sun Belt,fcs,fbs
+#b8b8b8,#e6c7b3,2021,6,,154,183,Wake Forest(19),Syracuse,8.0,pbp,ACC,ACC,fbs,fbs
 #9156c7,#4b83c3,2022,7,,256,290,James Madison(25),Georgia Southern,7.99,pbp,Sun Belt,Sun Belt,fbs,fbs
-#3f7fbd,#e3c2ab,2016,11,,221,228,Pittsburgh,Clemson(3),7.99,pbp,ACC,ACC,fbs,fbs
-#339969,#576f8c,2019,9,,2199,2649,Eastern Michigan,Toledo,7.99,pbp,Mid-American,Mid-American,fbs,fbs
 #3d75b8,#d9c78e,2022,2,,2636,349,UTSA,Army,7.99,pbp,Conference USA,FBS Independents,fbs,fbs
-#d98c8c,#838383,2023,1,,2641,2751,Texas Tech,Wyoming,7.99,pbp,Big 12,Mountain West,fbs,fbs
+#339969,#576f8c,2019,9,,2199,2649,Eastern Michigan,Toledo,7.99,pbp,Mid-American,Mid-American,fbs,fbs
+#3f7fbd,#e3c2ab,2016,11,,221,228,Pittsburgh,Clemson(3),7.99,pbp,ACC,ACC,fbs,fbs
 #6095ca,#4fb885,2023,11,,235,2429,Memphis,Charlotte,7.99,pbp,American Athletic,American Athletic,fbs,fbs
+#cbb4b7,#76d198,2026,4,,2241,276,Gardner-Webb,Marshall,7.99,pbp,OVC,Sun Belt,fcs,fbs
 #d5a6af,#885caf,2024,Bowls,rate bowl,164,2306,Rutgers,Kansas State,7.99,pbp,Big Ten,Big 12,fbs,fbs
-#3f7fbd,#f4f4f4,2016,4,,221,153,Pittsburgh,North Carolina,7.98,pbp,ACC,ACC,fbs,fbs
+#d98c8c,#838383,2023,1,,2641,2751,Texas Tech,Wyoming,7.99,pbp,Big 12,Mountain West,fbs,fbs
 #d98c8c,#cbbdb5,2015,13,,2641,251,Texas Tech,Texas,7.98,pbp,Big 12,Big 12,fbs,fbs
-#cbbdb5,#e6cab3,2020,9,,251,197,Texas,Oklahoma State(6),7.97,pbp,Big 12,Big 12,fbs,fbs
-#d17b7b,#ce919e,2017,12,,2439,167,UNLV,New Mexico,7.97,pbp,Mountain West,Mountain West,fbs,fbs
-#cbbdb5,#bca0a5,2020,6,,251,201,Texas(22),Oklahoma,7.97,pbp,Big 12,Big 12,fbs,fbs
+#3f7fbd,#f4f4f4,2016,4,,221,153,Pittsburgh,North Carolina,7.98,pbp,ACC,ACC,fbs,fbs
 #af3a3a,#b9a0a5,2024,Bowls,srs distribution las vegas bowl,245,30,Texas A&M,USC,7.97,legacy,SEC,Big Ten,fbs,fbs
-#848484,#bd3f7d,2018,13,,258,259,Virginia,Virginia Tech,7.96,pbp,ACC,ACC,fbs,fbs
+#d17b7b,#ce919e,2017,12,,2439,167,UNLV,New Mexico,7.97,pbp,Mountain West,Mountain West,fbs,fbs
+#cbbdb5,#e6cab3,2020,9,,251,197,Texas,Oklahoma State(6),7.97,pbp,Big 12,Big 12,fbs,fbs
+#cbbdb5,#bca0a5,2020,6,,251,201,Texas(22),Oklahoma,7.97,pbp,Big 12,Big 12,fbs,fbs
 #bc778f,#5d7193,2018,13,,9,12,Arizona State,Arizona,7.96,pbp,Pac-12,Pac-12,fbs,fbs
+#848484,#bd3f7d,2018,13,,258,259,Virginia,Virginia Tech,7.96,pbp,ACC,ACC,fbs,fbs
 #6095ca,#b8b8b8,2018,Bowls,jared birmingham bowl,235,154,Memphis,Wake Forest,7.96,pbp,American Athletic,ACC,fbs,fbs
 #3c73b2,#a6999b,2026,5,,277,66,West Virginia,Iowa State,7.96,pbp,Big 12,Big 12,fbs,fbs
-#e3c2ab,#5d7088,2020,10,,228,87,Clemson(1),Notre Dame(4),7.96,pbp,ACC,FBS Independents,fbs,fbs
 #b9a0a5,#adb8c1,2020,15,,30,26,USC(16),UCLA,7.96,pbp,Pac-12,Pac-12,fbs,fbs
-#b5b5b5,#d17b7b,2023,3,,238,2439,Vanderbilt,UNLV,7.95,pbp,SEC,Mountain West,fbs,fbs
-#5090c5,#359f7d,2023,10,,2226,5,Florida Atlantic,UAB,7.95,pbp,American Athletic,American Athletic,fbs,fbs
-#b6999d,#47c27c,2015,6,,265,2483,Washington State,Oregon,7.95,pbp,Pac-12,Pac-12,fbs,fbs
-#57c78b,#ffffff,2016,4,,249,242,North Texas,Rice,7.95,pbp,Conference USA,Conference USA,fbs,fbs
-#75807c,#b7b7b8,2025,2,,239,2567,Baylor,SMU(17),7.95,pbp,Big 12,ACC,fbs,fbs
-#cfbdbf,#6095ca,2016,13,,248,235,Houston(18),Memphis,7.95,pbp,American Athletic,American Athletic,fbs,fbs
+#e3c2ab,#5d7088,2020,10,,228,87,Clemson(1),Notre Dame(4),7.96,pbp,ACC,FBS Independents,fbs,fbs
 #707987,#978da5,2020,16,,145,99,Ole Miss,LSU,7.95,pbp,SEC,SEC,fbs,fbs
-#61a0ca,#3f78bc,2015,11,,23,2440,San José State,Nevada,7.95,pbp,Mountain West,Mountain West,fbs,fbs
+#cfbdbf,#6095ca,2016,13,,248,235,Houston(18),Memphis,7.95,pbp,American Athletic,American Athletic,fbs,fbs
 #bd9fa4,#707987,2017,9,,8,145,Arkansas,Ole Miss,7.95,pbp,SEC,SEC,fbs,fbs
+#b6999d,#47c27c,2015,6,,265,2483,Washington State,Oregon,7.95,pbp,Pac-12,Pac-12,fbs,fbs
+#75807c,#b7b7b8,2025,2,,239,2567,Baylor,SMU(17),7.95,pbp,Big 12,ACC,fbs,fbs
 #e6ccb3,#6b8bce,2021,10,,2633,96,Tennessee,Kentucky(18),7.95,pbp,SEC,SEC,fbs,fbs
+#61a0ca,#3f78bc,2015,11,,23,2440,San José State,Nevada,7.95,pbp,Mountain West,Mountain West,fbs,fbs
+#57c78b,#ffffff,2016,4,,249,242,North Texas,Rice,7.95,pbp,Conference USA,Conference USA,fbs,fbs
+#5090c5,#359f7d,2023,10,,2226,5,Florida Atlantic,UAB,7.95,pbp,American Athletic,American Athletic,fbs,fbs
+#b5b5b5,#d17b7b,2023,3,,238,2439,Vanderbilt,UNLV,7.95,pbp,SEC,Mountain West,fbs,fbs
 #3d75b8,#6388cb,2024,9,,2636,202,UTSA,Tulsa,7.95,pbp,American Athletic,American Athletic,fbs,fbs
 #57c78b,#5090c5,2024,7,,249,2226,North Texas,Florida Atlantic,7.95,pbp,American Athletic,American Athletic,fbs,fbs
 #d98c8c,#e0a3ae,2026,14,edward jones big 12 championship,2641,254,Texas Tech(8),Utah(2),7.95,pbp,Big 12,Big 12,fbs,fbs
 #4e6192,#75807c,2017,1,,2335,239,Liberty,Baylor,7.94,pbp,Big South,Big 12,fcs,fbs
-#4c4c4c,#e6c7b3,2022,3,,2509,183,Purdue,Syracuse,7.94,legacy,Big Ten,ACC,fbs,fbs
 #3c7eb4,#848484,2017,10,,59,258,Georgia Tech,Virginia,7.94,pbp,ACC,ACC,fbs,fbs
-#f4f4f4,#b8b8b8,2022,11,,153,154,North Carolina(15),Wake Forest,7.93,pbp,ACC,ACC,fbs,fbs
-#868686,#8e8e8e,2019,12,,2711,195,Western Michigan,Ohio,7.93,pbp,Mid-American,Mid-American,fbs,fbs
-#f2f2f2,#9785a6,2023,1,,38,2628,Colorado,TCU(17),7.93,pbp,Pac-12,Big 12,fbs,fbs
+#4c4c4c,#e6c7b3,2022,3,,2509,183,Purdue,Syracuse,7.94,legacy,Big Ten,ACC,fbs,fbs
 #d3a5b1,#47c27c,2024,7,,194,2483,Ohio State(2),Oregon(3),7.93,pbp,Big Ten,Big Ten,fbs,fbs
 #bd9fa4,#6095ca,2025,4,,8,235,Arkansas,Memphis,7.93,pbp,SEC,American Athletic,fbs,fbs
+#f4f4f4,#b8b8b8,2022,11,,153,154,North Carolina(15),Wake Forest,7.93,pbp,ACC,ACC,fbs,fbs
+#868686,#8e8e8e,2019,12,,2711,195,Western Michigan,Ohio,7.93,pbp,Mid-American,Mid-American,fbs,fbs
 #3c7eb4,#b8b8b8,2025,5,,59,154,Georgia Tech(16),Wake Forest,7.93,pbp,ACC,ACC,fbs,fbs
+#f2f2f2,#9785a6,2023,1,,38,2628,Colorado,TCU(17),7.93,pbp,Pac-12,Big 12,fbs,fbs
 #885caf,#cbbdb5,2023,10,,2306,251,Kansas State(25),Texas(7),7.93,pbp,Big 12,Big 12,fbs,fbs
-#e3c2ab,#6b8bce,2023,Bowls,taxslayer gator bowl,228,96,Clemson(20),Kentucky,7.92,pbp,ACC,SEC,fbs,fbs
-#357a9e,#d17b7b,2025,12,,328,2439,Utah State,UNLV,7.92,pbp,Mountain West,Mountain West,fbs,fbs
 #357a9e,#828282,2024,14,,328,36,Utah State,Colorado State,7.92,pbp,Mountain West,Mountain West,fbs,fbs
 #e9e1ce,#c24a54,2018,6,,142,2579,Missouri,South Carolina,7.92,pbp,SEC,SEC,fbs,fbs
-#b7b7b8,#4078be,2021,3,,2567,2348,SMU,Louisiana Tech,7.92,pbp,American Athletic,Conference USA,fbs,fbs
 #57c78b,#868686,2025,2,,249,2711,North Texas,Western Michigan,7.92,pbp,American Athletic,Mid-American,fbs,fbs
-#4e6192,#b7949a,2024,12,,2335,113,Liberty,Massachusetts,7.91,pbp,Conference USA,FBS Independents,fbs,fbs
-#d37d7b,#4078be,2024,11,,55,2348,Jacksonville State,Louisiana Tech,7.91,pbp,Conference USA,Conference USA,fbs,fbs
-#bc778f,#5c81c6,2025,Bowls,tony the tiger sun bowl,9,150,Arizona State,Duke,7.91,pbp,Big 12,ACC,fbs,fbs
-#3d68b7,#6e6e6e,2016,10,,6,2433,South Alabama,UL Monroe,7.91,pbp,Sun Belt,Sun Belt,fbs,fbs
-#d07980,#e6dbb3,2015,9,,2653,2026,Troy,App State,7.91,pbp,Sun Belt,Sun Belt,fbs,fbs
-#ddb4b6,#6e6e6e,2019,10,,2032,2433,Arkansas State,UL Monroe,7.91,pbp,Sun Belt,Sun Belt,fbs,fbs
-#3d77b8,#bd9fa4,2015,8,,2,8,Auburn,Arkansas,7.91,pbp,SEC,SEC,fbs,fbs
-#4e6192,#4abfc2,2020,Bowls,fbc mortgage cure bowl,2335,324,Liberty(17),Coastal Carolina(14),7.91,pbp,FBS Independents,Sun Belt,fbs,fbs
-#5096c4,#61a0ca,2016,12,,2005,23,Air Force,San José State,7.91,pbp,Mountain West,Mountain West,fbs,fbs
+#b7b7b8,#4078be,2021,3,,2567,2348,SMU,Louisiana Tech,7.92,pbp,American Athletic,Conference USA,fbs,fbs
+#357a9e,#d17b7b,2025,12,,328,2439,Utah State,UNLV,7.92,pbp,Mountain West,Mountain West,fbs,fbs
+#e3c2ab,#6b8bce,2023,Bowls,taxslayer gator bowl,228,96,Clemson(20),Kentucky,7.92,pbp,ACC,SEC,fbs,fbs
 #b7b7b8,#b48686,2026,13,,2567,24,SMU,Stanford,7.91,pbp,ACC,ACC,fbs,fbs
+#bc778f,#5c81c6,2025,Bowls,tony the tiger sun bowl,9,150,Arizona State,Duke,7.91,pbp,Big 12,ACC,fbs,fbs
+#5096c4,#61a0ca,2016,12,,2005,23,Air Force,San José State,7.91,pbp,Mountain West,Mountain West,fbs,fbs
+#d07980,#e6dbb3,2015,9,,2653,2026,Troy,App State,7.91,pbp,Sun Belt,Sun Belt,fbs,fbs
+#3d77b8,#bd9fa4,2015,8,,2,8,Auburn,Arkansas,7.91,pbp,SEC,SEC,fbs,fbs
+#ddb4b6,#6e6e6e,2019,10,,2032,2433,Arkansas State,UL Monroe,7.91,pbp,Sun Belt,Sun Belt,fbs,fbs
+#3d68b7,#6e6e6e,2016,10,,6,2433,South Alabama,UL Monroe,7.91,pbp,Sun Belt,Sun Belt,fbs,fbs
+#d37d7b,#4078be,2024,11,,55,2348,Jacksonville State,Louisiana Tech,7.91,pbp,Conference USA,Conference USA,fbs,fbs
+#4e6192,#b7949a,2024,12,,2335,113,Liberty,Massachusetts,7.91,pbp,Conference USA,FBS Independents,fbs,fbs
+#4e6192,#4abfc2,2020,Bowls,fbc mortgage cure bowl,2335,324,Liberty(17),Coastal Carolina(14),7.91,pbp,FBS Independents,Sun Belt,fbs,fbs
 #6095ca,#3d6bb7,2026,12,,235,2426,Memphis(24),Navy,7.9,pbp,American Athletic,American Athletic,fbs,fbs
-#a75a7c,#db93a2,2020,9,,135,120,Minnesota,Maryland,7.9,pbp,Big Ten,Big Ten,fbs,fbs
 #a4a4a4,#e7c8b6,2023,13,,77,356,Northwestern,Illinois,7.9,pbp,Big Ten,Big Ten,fbs,fbs
-#7fa4d4,#cbbdb5,2019,8,,2305,251,Kansas,Texas(15),7.9,pbp,Big 12,Big 12,fbs,fbs
-#b8b8b8,#d98c8c,2020,3,,154,152,Wake Forest,NC State,7.9,pbp,ACC,ACC,fbs,fbs
-#b7b7b8,#5c81c6,2024,9,,2567,150,SMU(22),Duke,7.9,pbp,ACC,ACC,fbs,fbs
 #9156c7,#848484,2023,2,,256,258,James Madison,Virginia,7.9,pbp,Sun Belt,ACC,fbs,fbs
-#6f82cf,#978da5,2021,7,,57,99,Florida(20),LSU,7.89,pbp,SEC,SEC,fbs,fbs
-#6095ca,#cfbdbf,2015,11,,235,248,Memphis(25),Houston(16),7.89,pbp,American Athletic,American Athletic,fbs,fbs
-#3d75b8,#4fb885,2015,11,,2636,2429,UTSA,Charlotte,7.89,pbp,Conference USA,Conference USA,fbs,fbs
-#e6c7b3,#848484,2015,7,,183,258,Syracuse,Virginia,7.89,pbp,ACC,ACC,fbs,fbs
-#3c73b2,#e6cab3,2018,12,,277,197,West Virginia(7),Oklahoma State,7.89,pbp,Big 12,Big 12,fbs,fbs
-#39aa8c,#6095ca,2020,10,,58,235,South Florida,Memphis,7.89,pbp,American Athletic,American Athletic,fbs,fbs
-#576f8c,#868686,2020,11,,2649,2711,Toledo,Western Michigan,7.89,pbp,Mid-American,Mid-American,fbs,fbs
-#339a72,#b7949a,2017,1,,62,113,Hawai'i,Massachusetts,7.89,pbp,Mountain West,FBS Independents,fbs,fbs
+#b7b7b8,#5c81c6,2024,9,,2567,150,SMU(22),Duke,7.9,pbp,ACC,ACC,fbs,fbs
+#b8b8b8,#d98c8c,2020,3,,154,152,Wake Forest,NC State,7.9,pbp,ACC,ACC,fbs,fbs
+#7fa4d4,#cbbdb5,2019,8,,2305,251,Kansas,Texas(15),7.9,pbp,Big 12,Big 12,fbs,fbs
+#a75a7c,#db93a2,2020,9,,135,120,Minnesota,Maryland,7.9,pbp,Big Ten,Big Ten,fbs,fbs
 #6b8bce,#c24a54,2026,5,,96,2579,Kentucky(24),South Carolina,7.89,pbp,SEC,SEC,fbs,fbs
+#3c73b2,#e6cab3,2018,12,,277,197,West Virginia(7),Oklahoma State,7.89,pbp,Big 12,Big 12,fbs,fbs
+#e6c7b3,#848484,2015,7,,183,258,Syracuse,Virginia,7.89,pbp,ACC,ACC,fbs,fbs
+#576f8c,#868686,2020,11,,2649,2711,Toledo,Western Michigan,7.89,pbp,Mid-American,Mid-American,fbs,fbs
+#6095ca,#cfbdbf,2015,11,,235,248,Memphis(25),Houston(16),7.89,pbp,American Athletic,American Athletic,fbs,fbs
+#339a72,#b7949a,2017,1,,62,113,Hawai'i,Massachusetts,7.89,pbp,Mountain West,FBS Independents,fbs,fbs
+#3d75b8,#4fb885,2015,11,,2636,2429,UTSA,Charlotte,7.89,pbp,Conference USA,Conference USA,fbs,fbs
+#39aa8c,#6095ca,2020,10,,58,235,South Florida,Memphis,7.89,pbp,American Athletic,American Athletic,fbs,fbs
+#6f82cf,#978da5,2021,7,,57,99,Florida(20),LSU,7.89,pbp,SEC,SEC,fbs,fbs
 #4c4c4c,#db93a2,2022,6,,2509,120,Purdue,Maryland,7.88,pbp,Big Ten,Big Ten,fbs,fbs
-#e6dbb3,#b7949a,2017,9,,2026,113,App State,Massachusetts,7.88,pbp,Sun Belt,FBS Independents,fbs,fbs
-#dd9da6,#6095ca,2015,4,,2132,235,Cincinnati,Memphis,7.88,pbp,American Athletic,American Athletic,fbs,fbs
 #e6cab3,#5d7088,2021,Bowls,playstation fiesta bowl,197,87,Oklahoma State(7),Notre Dame(8),7.88,pbp,Big 12,FBS Independents,fbs,fbs
-#b8b8b8,#f4f4f4,2020,11,,154,153,Wake Forest,North Carolina,7.88,pbp,ACC,ACC,fbs,fbs
 #937a7f,#6b8bce,2016,8,,344,96,Mississippi State,Kentucky,7.88,pbp,SEC,SEC,fbs,fbs
-#5d7088,#6989c7,2025,3,,41,48,UConn,Delaware,7.87,pbp,FBS Independents,Conference USA,fbs,fbs
-#44699b,#b9a0a5,2024,7,,213,30,Penn State(4),USC,7.87,pbp,Big Ten,Big Ten,fbs,fbs
-#75807c,#a6999b,2016,5,,239,66,Baylor(13),Iowa State,7.87,pbp,Big 12,Big 12,fbs,fbs
+#dd9da6,#6095ca,2015,4,,2132,235,Cincinnati,Memphis,7.88,pbp,American Athletic,American Athletic,fbs,fbs
+#b8b8b8,#f4f4f4,2020,11,,154,153,Wake Forest,North Carolina,7.88,pbp,ACC,ACC,fbs,fbs
+#e6dbb3,#b7949a,2017,9,,2026,113,App State,Massachusetts,7.88,pbp,Sun Belt,FBS Independents,fbs,fbs
 #99a6b8,#ddb4b6,2020,7,,2247,2032,Georgia State,Arkansas State,7.87,pbp,Sun Belt,Sun Belt,fbs,fbs
+#75807c,#a6999b,2016,5,,239,66,Baylor(13),Iowa State,7.87,pbp,Big 12,Big 12,fbs,fbs
+#44699b,#b9a0a5,2024,7,,213,30,Penn State(4),USC,7.87,pbp,Big Ten,Big Ten,fbs,fbs
+#5d7088,#6989c7,2025,3,,41,48,UConn,Delaware,7.87,pbp,FBS Independents,Conference USA,fbs,fbs
 #7cb0d3,#e9e1ce,2016,8,,2393,142,Middle Tennessee,Missouri,7.86,pbp,Conference USA,SEC,fbs,fbs
+#828282,#f2f2f2,2023,3,,36,38,Colorado State,Colorado(18),7.86,pbp,Mountain West,Pac-12,fbs,fbs
+#d88a96,#b8b8b8,2019,7,,97,154,Louisville,Wake Forest(19),7.86,pbp,ACC,ACC,fbs,fbs
 #5d7088,#a0a0a0,2021,1,,87,52,Notre Dame(9),Florida State,7.86,pbp,FBS Independents,ACC,fbs,fbs
+#885caf,#a6999b,2018,13,,2306,66,Kansas State,Iowa State(25),7.86,pbp,Big 12,Big 12,fbs,fbs
 #4078be,#937a7f,2021,1,,2348,344,Louisiana Tech,Mississippi State,7.86,pbp,Conference USA,SEC,fbs,fbs
 #3c73b2,#3f7fbd,2024,3,,277,221,West Virginia,Pittsburgh,7.86,pbp,Big 12,ACC,fbs,fbs
-#e6cab3,#885caf,2016,10,,197,2306,Oklahoma State(22),Kansas State,7.86,pbp,Big 12,Big 12,fbs,fbs
-#828282,#f2f2f2,2023,3,,36,38,Colorado State,Colorado(18),7.86,pbp,Mountain West,Pac-12,fbs,fbs
-#885caf,#a6999b,2018,13,,2306,66,Kansas State,Iowa State(25),7.86,pbp,Big 12,Big 12,fbs,fbs
 #5090c5,#8e8e8e,2022,1,,2226,195,Florida Atlantic,Ohio,7.86,pbp,Conference USA,Mid-American,fbs,fbs
-#d88a96,#b8b8b8,2019,7,,97,154,Louisville,Wake Forest(19),7.86,pbp,ACC,ACC,fbs,fbs
-#e6c6c7,#cc6666,2022,3,,98,84,Western Kentucky,Indiana,7.85,pbp,Conference USA,Big Ten,fbs,fbs
-#d2adae,#4078be,2026,6,,309,2348,Louisiana,Louisiana Tech,7.85,pbp,Sun Belt,Sun Belt,fbs,fbs
-#937a7f,#bd9fa4,2025,10,,344,8,Mississippi State,Arkansas,7.85,pbp,SEC,SEC,fbs,fbs
-#4c4c4c,#e7c8b6,2016,6,,2509,356,Purdue,Illinois,7.85,pbp,Big Ten,Big Ten,fbs,fbs
+#e6cab3,#885caf,2016,10,,197,2306,Oklahoma State(22),Kansas State,7.86,pbp,Big 12,Big 12,fbs,fbs
 #c24a54,#af3a3a,2025,12,,2579,245,South Carolina,Texas A&M(3),7.85,pbp,SEC,SEC,fbs,fbs
+#d2adae,#4078be,2026,6,,309,2348,Louisiana,Louisiana Tech,7.85,pbp,Sun Belt,Sun Belt,fbs,fbs
+#e6c6c7,#cc6666,2022,3,,98,84,Western Kentucky,Indiana,7.85,pbp,Conference USA,Big Ten,fbs,fbs
 #cc7a91,#d9c78e,2017,8,,218,349,Temple,Army,7.85,pbp,American Athletic,FBS Independents,fbs,fbs
+#4c4c4c,#e7c8b6,2016,6,,2509,356,Purdue,Illinois,7.85,pbp,Big Ten,Big Ten,fbs,fbs
+#937a7f,#bd9fa4,2025,10,,344,8,Mississippi State,Arkansas,7.85,pbp,SEC,SEC,fbs,fbs
 #dc97a7,#339a72,2019,10,,278,62,Fresno State,Hawai'i,7.85,pbp,Mountain West,Mountain West,fbs,fbs
 #bca0a5,#7fa4d4,2023,9,,201,2305,Oklahoma(6),Kansas,7.84,pbp,Big 12,Big 12,fbs,fbs
-#917e9c,#cc7a91,2022,13,,151,218,East Carolina,Temple,7.84,pbp,American Athletic,American Athletic,fbs,fbs
 #4078be,#7cb0d3,2016,4,,2348,2393,Louisiana Tech,Middle Tennessee,7.84,pbp,Conference USA,Conference USA,fbs,fbs
-#e3c2ab,#b8b8b8,2022,4,,228,154,Clemson(5),Wake Forest(21),7.84,pbp,ACC,ACC,fbs,fbs
+#b57f81,#e6ccb3,2025,13,,166,2638,New Mexico State,UTEP,7.84,pbp,Conference USA,Conference USA,fbs,fbs
+#339969,#dc9797,2016,11,,2199,2050,Eastern Michigan,Ball State,7.84,pbp,Mid-American,Mid-American,fbs,fbs
+#917e9c,#cc7a91,2022,13,,151,218,East Carolina,Temple,7.84,pbp,American Athletic,American Athletic,fbs,fbs
+#e6cab3,#6f92cf,2024,8,,197,252,Oklahoma State,BYU(13),7.84,pbp,Big 12,Big 12,fbs,fbs
 #dc9797,#cf6e75,2020,10,,2050,193,Ball State,Miami (OH),7.84,legacy,Mid-American,Mid-American,fbs,fbs
 #9785a6,#885caf,2015,6,,2628,2306,TCU(2),Kansas State,7.84,pbp,Big 12,Big 12,fbs,fbs
 #d5a6af,#db93a2,2020,15,,164,120,Rutgers,Maryland,7.84,pbp,Big Ten,Big Ten,fbs,fbs
-#e6cab3,#6f92cf,2024,8,,197,252,Oklahoma State,BYU(13),7.84,pbp,Big 12,Big 12,fbs,fbs
-#b57f81,#e6ccb3,2025,13,,166,2638,New Mexico State,UTEP,7.84,pbp,Conference USA,Conference USA,fbs,fbs
-#339969,#dc9797,2016,11,,2199,2050,Eastern Michigan,Ball State,7.84,pbp,Mid-American,Mid-American,fbs,fbs
+#e3c2ab,#b8b8b8,2022,4,,228,154,Clemson(5),Wake Forest(21),7.84,pbp,ACC,ACC,fbs,fbs
+#f0e8d6,#4e6192,2025,14,,338,2335,Kennesaw State,Liberty,7.83,pbp,Conference USA,Conference USA,fbs,fbs
+#345b9d,#4fb885,2016,7,,2229,2429,Florida International,Charlotte,7.83,pbp,Conference USA,Conference USA,fbs,fbs
+#ddb4b6,#d07980,2019,5,,2032,2653,Arkansas State,Troy,7.83,pbp,Sun Belt,Sun Belt,fbs,fbs
 #4fb885,#519bc5,2015,7,,2429,295,Charlotte,Old Dominion,7.83,pbp,Conference USA,Conference USA,fbs,fbs
+#bc778f,#b9a0a5,2020,10,,9,30,Arizona State,USC(20),7.83,pbp,Pac-12,Pac-12,fbs,fbs
 #d2adae,#99a6b8,2020,3,,309,2247,Louisiana(19),Georgia State,7.83,pbp,Sun Belt,Sun Belt,fbs,fbs
-#bca0a5,#e6cab3,2021,13,,201,197,Oklahoma(10),Oklahoma State(7),7.83,pbp,Big 12,Big 12,fbs,fbs
 #ce6c81,#b6999d,2016,1,,331,265,Eastern Washington,Washington State,7.83,pbp,Big Sky,Pac-12,fcs,fbs
+#bca0a5,#e6cab3,2017,10,,201,197,Oklahoma(8),Oklahoma State(11),7.83,pbp,Big 12,Big 12,fbs,fbs
 #f0e8d6,#e6c6c7,2026,13,,338,98,Kennesaw State,Western Kentucky,7.83,pbp,Conference USA,Conference USA,fbs,fbs
 #cfa0a8,#c0437e,2024,5,,21,2117,San Diego State,Central Michigan,7.83,pbp,Mountain West,Mid-American,fbs,fbs
-#ddb4b6,#d07980,2019,5,,2032,2653,Arkansas State,Troy,7.83,pbp,Sun Belt,Sun Belt,fbs,fbs
-#bc778f,#b9a0a5,2020,10,,9,30,Arizona State,USC(20),7.83,pbp,Pac-12,Pac-12,fbs,fbs
-#345b9d,#4fb885,2016,7,,2229,2429,Florida International,Charlotte,7.83,pbp,Conference USA,Conference USA,fbs,fbs
-#f0e8d6,#4e6192,2025,14,,338,2335,Kennesaw State,Liberty,7.83,pbp,Conference USA,Conference USA,fbs,fbs
-#bca0a5,#e6cab3,2017,10,,201,197,Oklahoma(8),Oklahoma State(11),7.83,pbp,Big 12,Big 12,fbs,fbs
-#bd9fa4,#e6cab3,2024,2,,8,197,Arkansas,Oklahoma State(16),7.82,pbp,SEC,Big 12,fbs,fbs
-#339a72,#cfa0a8,2018,13,,62,21,Hawai'i,San Diego State,7.82,pbp,Mountain West,Mountain West,fbs,fbs
+#bca0a5,#e6cab3,2021,13,,201,197,Oklahoma(10),Oklahoma State(7),7.83,pbp,Big 12,Big 12,fbs,fbs
 #dc9797,#4c85c3,2019,13,,2050,2309,Ball State,Kent State,7.82,pbp,Mid-American,Mid-American,fbs,fbs
-#bd9099,#3d77b8,2021,13,,333,2,Alabama(3),Auburn,7.82,pbp,SEC,SEC,fbs,fbs
 #6b8bce,#d88a96,2016,13,,96,97,Kentucky,Louisville(11),7.82,pbp,SEC,ACC,fbs,fbs
-#e1bbbf,#339969,2018,5,,2459,2199,Northern Illinois,Eastern Michigan,7.81,pbp,Mid-American,Mid-American,fbs,fbs
+#bd9099,#3d77b8,2021,13,,333,2,Alabama(3),Auburn,7.82,pbp,SEC,SEC,fbs,fbs
+#339a72,#cfa0a8,2018,13,,62,21,Hawai'i,San Diego State,7.82,pbp,Mountain West,Mountain West,fbs,fbs
+#bd9fa4,#e6cab3,2024,2,,8,197,Arkansas,Oklahoma State(16),7.82,pbp,SEC,Big 12,fbs,fbs
 #359f7d,#4078be,2020,9,,5,2348,UAB,Louisiana Tech,7.81,pbp,Conference USA,Conference USA,fbs,fbs
-#3974ac,#d3a5b1,2016,13,,130,194,Michigan(3),Ohio State(2),7.81,pbp,Big Ten,Big Ten,fbs,fbs
 #5d7088,#5090c5,2025,13,,41,2226,UConn,Florida Atlantic,7.81,pbp,FBS Independents,American Athletic,fbs,fbs
+#3974ac,#d3a5b1,2016,13,,130,194,Michigan(3),Ohio State(2),7.81,pbp,Big Ten,Big Ten,fbs,fbs
+#e1bbbf,#339969,2018,5,,2459,2199,Northern Illinois,Eastern Michigan,7.81,pbp,Mid-American,Mid-American,fbs,fbs
 #f2f2f2,#da8f8f,2018,2,,38,158,Colorado,Nebraska,7.81,pbp,Pac-12,Big Ten,fbs,fbs
-#e0a3ae,#adb8c1,2016,8,,254,26,Utah(19),UCLA,7.8,pbp,Pac-12,Pac-12,fbs,fbs
-#f4ebe0,#d2adae,2023,11,,2572,309,Southern Miss,Louisiana,7.8,legacy,Sun Belt,Sun Belt,fbs,fbs
-#bca0a5,#cbbdb5,2021,6,,201,251,Oklahoma(6),Texas(21),7.8,pbp,Big 12,Big 12,fbs,fbs
-#d98c8c,#3aaf80,2026,Bowls,,2641,2390,Texas Tech(9),Miami(6),7.8,legacy,Big 12,ACC,fbs,fbs
-#b48686,#9785a6,2017,Bowls,valero alamo bowl,24,2628,Stanford(20),TCU(9),7.8,pbp,Pac-12,Big 12,fbs,fbs
-#b6999d,#bc778f,2019,7,,265,9,Washington State,Arizona State(18),7.8,pbp,Pac-12,Pac-12,fbs,fbs
-#e6c6c7,#519bc5,2023,Bowls,famous toastery bowl,98,295,Western Kentucky,Old Dominion,7.8,pbp,Conference USA,Sun Belt,fbs,fbs
-#47c27c,#bc778f,2017,4,,2483,9,Oregon(24),Arizona State,7.8,pbp,Pac-12,Pac-12,fbs,fbs
-#707987,#6b8bce,2017,10,,145,96,Ole Miss,Kentucky,7.8,pbp,SEC,SEC,fbs,fbs
 #3aaf80,#d98c8c,2020,10,,2390,152,Miami(11),NC State,7.8,pbp,ACC,ACC,fbs,fbs
-#6f82cf,#6b8bce,2017,4,,57,96,Florida(20),Kentucky,7.8,pbp,SEC,SEC,fbs,fbs
+#47c27c,#bc778f,2017,4,,2483,9,Oregon(24),Arizona State,7.8,pbp,Pac-12,Pac-12,fbs,fbs
 #af3a3a,#bd9fa4,2017,4,,245,8,Texas A&M,Arkansas,7.8,pbp,SEC,SEC,fbs,fbs
+#bca0a5,#cbbdb5,2021,6,,201,251,Oklahoma(6),Texas(21),7.8,pbp,Big 12,Big 12,fbs,fbs
+#f4ebe0,#d2adae,2023,11,,2572,309,Southern Miss,Louisiana,7.8,legacy,Sun Belt,Sun Belt,fbs,fbs
+#e0a3ae,#adb8c1,2016,8,,254,26,Utah(19),UCLA,7.8,pbp,Pac-12,Pac-12,fbs,fbs
+#b6999d,#bc778f,2019,7,,265,9,Washington State,Arizona State(18),7.8,pbp,Pac-12,Pac-12,fbs,fbs
+#707987,#6b8bce,2017,10,,145,96,Ole Miss,Kentucky,7.8,pbp,SEC,SEC,fbs,fbs
+#6f82cf,#6b8bce,2017,4,,57,96,Florida(20),Kentucky,7.8,pbp,SEC,SEC,fbs,fbs
 #99a6b8,#4abfc2,2021,11,,2247,324,Georgia State,Coastal Carolina(22),7.8,pbp,Sun Belt,Sun Belt,fbs,fbs
-#c65681,#d9c78e,2015,1,,2230,349,Fordham,Army,7.79,pbp,Patriot,FBS Independents,fcs,fbs
-#e6c6c7,#4078be,2025,9,,98,2348,Western Kentucky,Louisiana Tech,7.79,pbp,Conference USA,Conference USA,fbs,fbs
-#6095ca,#cfbdbf,2017,8,,235,248,Memphis(25),Houston,7.79,pbp,American Athletic,American Athletic,fbs,fbs
+#b48686,#9785a6,2017,Bowls,valero alamo bowl,24,2628,Stanford(20),TCU(9),7.8,pbp,Pac-12,Big 12,fbs,fbs
+#e6c6c7,#519bc5,2023,Bowls,famous toastery bowl,98,295,Western Kentucky,Old Dominion,7.8,pbp,Conference USA,Sun Belt,fbs,fbs
 #6e6e6e,#dc97a7,2022,2,,204,278,Oregon State,Fresno State,7.79,pbp,Pac-12,Mountain West,fbs,fbs
 #4b83c3,#da8f8f,2022,2,,290,158,Georgia Southern,Nebraska,7.79,pbp,Sun Belt,Big Ten,fbs,fbs
-#e1bbbf,#ad9a9d,2023,1,,2459,103,Northern Illinois,Boston College,7.78,pbp,Mid-American,ACC,fbs,fbs
-#576f8c,#935531,2023,12,,2649,189,Toledo,Bowling Green,7.78,pbp,Mid-American,Mid-American,fbs,fbs
-#6095ca,#6388cb,2019,9,,235,202,Memphis,Tulsa,7.78,pbp,American Athletic,American Athletic,fbs,fbs
-#3f647f,#cbbdb5,2015,3,,25,251,California,Texas,7.78,pbp,Pac-12,Big 12,fbs,fbs
-#3974ac,#cc6666,2015,11,,130,84,Michigan(15),Indiana,7.78,pbp,Big Ten,Big Ten,fbs,fbs
-#f4f4f4,#a0a0a0,2016,5,,153,52,North Carolina,Florida State(12),7.78,pbp,ACC,ACC,fbs,fbs
+#6095ca,#cfbdbf,2017,8,,235,248,Memphis(25),Houston,7.79,pbp,American Athletic,American Athletic,fbs,fbs
+#e6c6c7,#4078be,2025,9,,98,2348,Western Kentucky,Louisiana Tech,7.79,pbp,Conference USA,Conference USA,fbs,fbs
+#c65681,#d9c78e,2015,1,,2230,349,Fordham,Army,7.79,pbp,Patriot,FBS Independents,fcs,fbs
 #76d198,#e6dbb3,2021,4,,276,2026,Marshall,App State,7.78,pbp,Conference USA,Sun Belt,fbs,fbs
+#f4f4f4,#a0a0a0,2016,5,,153,52,North Carolina,Florida State(12),7.78,pbp,ACC,ACC,fbs,fbs
 #e6c7b3,#bd3f7d,2021,8,,183,259,Syracuse,Virginia Tech,7.78,pbp,ACC,ACC,fbs,fbs
+#e1bbbf,#ad9a9d,2023,1,,2459,103,Northern Illinois,Boston College,7.78,pbp,Mid-American,ACC,fbs,fbs
 #a75a7c,#44699b,2016,5,,135,213,Minnesota,Penn State,7.78,pbp,Big Ten,Big Ten,fbs,fbs
 #d17b7b,#339a72,2016,7,,2439,62,UNLV,Hawai'i,7.78,pbp,Mountain West,Mountain West,fbs,fbs
-#3f647f,#bd3f7d,2025,9,,25,259,California,Virginia Tech,7.77,pbp,ACC,ACC,fbs,fbs
-#a6a0a1,#cc6666,2015,1,,79,84,Southern Illinois,Indiana,7.77,pbp,MVFC,Big Ten,fcs,fbs
-#6f92cf,#7fa4d4,2026,12,,252,2305,BYU(12),Kansas,7.77,pbp,Big 12,Big 12,fbs,fbs
+#576f8c,#935531,2023,12,,2649,189,Toledo,Bowling Green,7.78,pbp,Mid-American,Mid-American,fbs,fbs
+#3974ac,#cc6666,2015,11,,130,84,Michigan(15),Indiana,7.78,pbp,Big Ten,Big Ten,fbs,fbs
+#6095ca,#6388cb,2019,9,,235,202,Memphis,Tulsa,7.78,pbp,American Athletic,American Athletic,fbs,fbs
+#3f647f,#cbbdb5,2015,3,,25,251,California,Texas,7.78,pbp,Pac-12,Big 12,fbs,fbs
 #e6c7b3,#f4f4f4,2026,8,,183,153,Syracuse,North Carolina,7.77,pbp,ACC,ACC,fbs,fbs
 #4c85c3,#6f7cc9,2022,13,,2309,2084,Kent State,Buffalo,7.77,pbp,Mid-American,Mid-American,fbs,fbs
+#a6a0a1,#cc6666,2015,1,,79,84,Southern Illinois,Indiana,7.77,pbp,MVFC,Big Ten,fcs,fbs
+#3f647f,#bd3f7d,2025,9,,25,259,California,Virginia Tech,7.77,pbp,ACC,ACC,fbs,fbs
+#6f92cf,#7fa4d4,2026,12,,252,2305,BYU(12),Kansas,7.77,pbp,Big 12,Big 12,fbs,fbs
 #57c78b,#ffffff,2021,9,,249,242,North Texas,Rice,7.77,legacy,Conference USA,Conference USA,fbs,fbs
-#3d6bb7,#b7b7b8,2018,4,,2426,2567,Navy,SMU,7.76,pbp,American Athletic,American Athletic,fbs,fbs
-#e6cab3,#75807c,2018,10,,197,239,Oklahoma State,Baylor,7.76,pbp,Big 12,Big 12,fbs,fbs
-#cbbdb5,#bca0a5,2018,6,,251,201,Texas(19),Oklahoma(7),7.76,pbp,Big 12,Big 12,fbs,fbs
-#c0437e,#e1bbbf,2016,7,,2117,2459,Central Michigan,Northern Illinois,7.76,legacy,Mid-American,Mid-American,fbs,fbs
-#3c73b2,#d98c8c,2026,10,,277,2641,West Virginia,Texas Tech(13),7.76,pbp,Big 12,Big 12,fbs,fbs
-#6388cb,#39aa8c,2021,7,,202,58,Tulsa,South Florida,7.76,pbp,American Athletic,American Athletic,fbs,fbs
 #e6ccb3,#937a7f,2025,5,,2633,344,Tennessee(15),Mississippi State,7.76,pbp,SEC,SEC,fbs,fbs
+#e6cab3,#75807c,2018,10,,197,239,Oklahoma State,Baylor,7.76,pbp,Big 12,Big 12,fbs,fbs
+#3c73b2,#d98c8c,2026,10,,277,2641,West Virginia,Texas Tech(13),7.76,pbp,Big 12,Big 12,fbs,fbs
+#c0437e,#e1bbbf,2016,7,,2117,2459,Central Michigan,Northern Illinois,7.76,legacy,Mid-American,Mid-American,fbs,fbs
+#cbbdb5,#bca0a5,2018,6,,251,201,Texas(19),Oklahoma(7),7.76,pbp,Big 12,Big 12,fbs,fbs
+#3d6bb7,#b7b7b8,2018,4,,2426,2567,Navy,SMU,7.76,pbp,American Athletic,American Athletic,fbs,fbs
 #6e6e6e,#a0a0a0,2019,2,,2433,52,UL Monroe,Florida State,7.76,pbp,Sun Belt,ACC,fbs,fbs
-#ffffff,#5090c5,2015,6,,242,2226,Rice,Florida Atlantic,7.75,pbp,Conference USA,Conference USA,fbs,fbs
-#db93a2,#d5a6af,2015,13,,120,164,Maryland,Rutgers,7.75,pbp,Big Ten,Big Ten,fbs,fbs
+#6388cb,#39aa8c,2021,7,,202,58,Tulsa,South Florida,7.76,pbp,American Athletic,American Athletic,fbs,fbs
+#838383,#3f78bc,2020,8,,2751,2440,Wyoming,Nevada,7.75,pbp,Mountain West,Mountain West,fbs,fbs
 #ad9a9d,#d88a96,2017,7,,103,97,Boston College,Louisville,7.75,pbp,ACC,ACC,fbs,fbs
+#db93a2,#d5a6af,2015,13,,120,164,Maryland,Rutgers,7.75,pbp,Big Ten,Big Ten,fbs,fbs
+#b6999d,#d5a6af,2015,2,,265,164,Washington State,Rutgers,7.75,pbp,Pac-12,Big Ten,fbs,fbs
+#e6dbb3,#44699b,2018,1,,2026,213,App State,Penn State(10),7.75,pbp,Sun Belt,Big Ten,fbs,fbs
+#47c27c,#b48686,2015,11,,2483,24,Oregon,Stanford(7),7.75,pbp,Pac-12,Pac-12,fbs,fbs
 #4fb885,#345b9d,2017,5,,2429,2229,Charlotte,Florida International,7.75,pbp,Conference USA,Conference USA,fbs,fbs
 #47c27c,#6e6e6e,2022,13,,2483,204,Oregon(10),Oregon State(22),7.75,pbp,Pac-12,Pac-12,fbs,fbs
-#838383,#3f78bc,2020,8,,2751,2440,Wyoming,Nevada,7.75,pbp,Mountain West,Mountain West,fbs,fbs
-#47c27c,#b48686,2015,11,,2483,24,Oregon,Stanford(7),7.75,pbp,Pac-12,Pac-12,fbs,fbs
-#e6dbb3,#44699b,2018,1,,2026,213,App State,Penn State(10),7.75,pbp,Sun Belt,Big Ten,fbs,fbs
-#b6999d,#d5a6af,2015,2,,265,164,Washington State,Rutgers,7.75,pbp,Pac-12,Big Ten,fbs,fbs
+#ffffff,#5090c5,2015,6,,242,2226,Rice,Florida Atlantic,7.75,pbp,Conference USA,Conference USA,fbs,fbs
 #935531,#576f8c,2022,12,,189,2649,Bowling Green,Toledo,7.74,pbp,Mid-American,Mid-American,fbs,fbs
 #99a6b8,#d07980,2020,8,,2247,2653,Georgia State,Troy,7.74,pbp,Sun Belt,Sun Belt,fbs,fbs
 #cbbdb5,#b9a0a5,2017,3,,251,30,Texas,USC(4),7.74,pbp,Big 12,Pac-12,fbs,fbs
@@ -421,8 +421,8 @@ away_color,home_color,season,week,notes,away_id,home_id,away_team,home_team,game
 #bd9099,#e3c2ab,2015,Bowls,cfp national championship game pres. by at&t,333,228,Alabama(1),Clemson(2),7.72,pbp,SEC,ACC,fbs,fbs
 #3c7eb4,#ad9a9d,2025,12,,59,103,Georgia Tech(14),Boston College,7.72,pbp,ACC,ACC,fbs,fbs
 #6f92cf,#da8f8f,2015,1,,252,158,BYU,Nebraska,7.72,pbp,FBS Independents,Big Ten,fbs,fbs
-#6e6e6e,#3f78bc,2018,3,,204,2440,Oregon State,Nevada,7.72,pbp,Pac-12,Mountain West,fbs,fbs
 #e6c7b3,#3f7fbd,2018,6,,183,221,Syracuse,Pittsburgh,7.72,pbp,ACC,ACC,fbs,fbs
+#6e6e6e,#3f78bc,2018,3,,204,2440,Oregon State,Nevada,7.72,pbp,Pac-12,Mountain West,fbs,fbs
 #5c81c6,#5d7088,2016,4,,150,87,Duke,Notre Dame,7.72,pbp,ACC,FBS Independents,fbs,fbs
 #e6dbb3,#6e6e6e,2017,10,,2026,2433,App State,UL Monroe,7.72,pbp,Sun Belt,Sun Belt,fbs,fbs
 #3974ac,#7b7b7b,2021,9,,130,127,Michigan(6),Michigan State(8),7.71,pbp,Big Ten,Big Ten,fbs,fbs
@@ -446,121 +446,121 @@ away_color,home_color,season,week,notes,away_id,home_id,away_team,home_team,game
 #5d7088,#ffffff,2025,9,,41,242,UConn,Rice,7.69,pbp,FBS Independents,American Athletic,fbs,fbs
 #bd9099,#707987,2016,3,,333,145,Alabama(1),Ole Miss(19),7.69,pbp,SEC,SEC,fbs,fbs
 #75807c,#7fa4d4,2026,8,,239,2305,Baylor,Kansas,7.69,pbp,Big 12,Big 12,fbs,fbs
-#3e72b9,#b7949a,2026,12,,2006,113,Akron,Massachusetts,7.68,pbp,Mid-American,Mid-American,fbs,fbs
-#848484,#b8b8b8,2024,2,,258,154,Virginia,Wake Forest,7.68,pbp,ACC,ACC,fbs,fbs
-#57c78b,#4fb885,2019,9,,249,2429,North Texas,Charlotte,7.68,pbp,Conference USA,Conference USA,fbs,fbs
-#b5b5b5,#e6c6c7,2016,4,,238,98,Vanderbilt,Western Kentucky,7.68,pbp,SEC,Conference USA,fbs,fbs
-#40be99,#b7b7b8,2017,13,,2655,2567,Tulane,SMU,7.68,pbp,American Athletic,American Athletic,fbs,fbs
-#b6999d,#b9a0a5,2018,4,,265,30,Washington State,USC,7.68,pbp,Pac-12,Pac-12,fbs,fbs
-#5d7193,#339a72,2019,1,,12,62,Arizona,Hawai'i,7.68,pbp,Pac-12,Mountain West,fbs,fbs
-#a0a0a0,#d88a96,2022,3,,52,97,Florida State,Louisville,7.68,pbp,ACC,ACC,fbs,fbs
-#b9a0a5,#9785a6,2025,Bowls,valero alamo bowl,30,2628,USC(20),TCU(25),7.68,pbp,Big Ten,Big 12,fbs,fbs
 #bc778f,#5d7193,2022,13,,9,12,Arizona State,Arizona,7.68,pbp,Pac-12,Pac-12,fbs,fbs
+#b6999d,#b9a0a5,2018,4,,265,30,Washington State,USC,7.68,pbp,Pac-12,Pac-12,fbs,fbs
+#40be99,#b7b7b8,2017,13,,2655,2567,Tulane,SMU,7.68,pbp,American Athletic,American Athletic,fbs,fbs
+#848484,#b8b8b8,2024,2,,258,154,Virginia,Wake Forest,7.68,pbp,ACC,ACC,fbs,fbs
 #b5b5b5,#e9e1ce,2024,4,,238,142,Vanderbilt,Missouri(7),7.68,pbp,SEC,SEC,fbs,fbs
-#99a6b8,#9156c7,2022,12,,2247,256,Georgia State,James Madison,7.67,pbp,Sun Belt,Sun Belt,fbs,fbs
+#a0a0a0,#d88a96,2022,3,,52,97,Florida State,Louisville,7.68,pbp,ACC,ACC,fbs,fbs
+#5d7193,#339a72,2019,1,,12,62,Arizona,Hawai'i,7.68,pbp,Pac-12,Mountain West,fbs,fbs
+#b5b5b5,#e6c6c7,2016,4,,238,98,Vanderbilt,Western Kentucky,7.68,pbp,SEC,Conference USA,fbs,fbs
+#3e72b9,#b7949a,2026,12,,2006,113,Akron,Massachusetts,7.68,pbp,Mid-American,Mid-American,fbs,fbs
+#b9a0a5,#9785a6,2025,Bowls,valero alamo bowl,30,2628,USC(20),TCU(25),7.68,pbp,Big Ten,Big 12,fbs,fbs
+#57c78b,#4fb885,2019,9,,249,2429,North Texas,Charlotte,7.68,pbp,Conference USA,Conference USA,fbs,fbs
+#e2c9a6,#3f78bc,2017,3,,304,2440,Idaho State,Nevada,7.67,pbp,Big Sky,Mountain West,fcs,fbs
 #b9a0a5,#db93a2,2024,8,,30,120,USC,Maryland,7.67,pbp,Big Ten,Big Ten,fbs,fbs
-#3f7fbd,#bd3f7d,2026,5,,221,259,Pittsburgh,Virginia Tech,7.67,pbp,ACC,ACC,fbs,fbs
-#75807c,#f2f2f2,2024,4,,239,38,Baylor,Colorado,7.67,pbp,Big 12,Big 12,fbs,fbs
+#7cb0d3,#359f7d,2017,7,,2393,5,Middle Tennessee,UAB,7.67,pbp,Conference USA,Conference USA,fbs,fbs
 #d2adae,#99a6b8,2026,13,,309,2247,Louisiana,Georgia State,7.67,pbp,Sun Belt,Sun Belt,fbs,fbs
-#dc97a7,#4c4c4c,2023,1,,278,2509,Fresno State,Purdue,7.67,pbp,Mountain West,Big Ten,fbs,fbs
+#99a6b8,#9156c7,2022,12,,2247,256,Georgia State,James Madison,7.67,pbp,Sun Belt,Sun Belt,fbs,fbs
 #885caf,#75807c,2018,6,,2306,239,Kansas State,Baylor,7.67,pbp,Big 12,Big 12,fbs,fbs
 #d88a96,#e3c2ab,2016,5,,97,228,Louisville(3),Clemson(5),7.67,pbp,ACC,ACC,fbs,fbs
-#7cb0d3,#359f7d,2017,7,,2393,5,Middle Tennessee,UAB,7.67,pbp,Conference USA,Conference USA,fbs,fbs
-#e2c9a6,#3f78bc,2017,3,,304,2440,Idaho State,Nevada,7.67,pbp,Big Sky,Mountain West,fcs,fbs
-#3d6bb7,#cc7a91,2025,7,,2426,218,Navy,Temple,7.66,pbp,American Athletic,American Athletic,fbs,fbs
-#707987,#bd9fa4,2018,7,,145,8,Ole Miss,Arkansas,7.66,pbp,SEC,SEC,fbs,fbs
+#dc97a7,#4c4c4c,2023,1,,278,2509,Fresno State,Purdue,7.67,pbp,Mountain West,Big Ten,fbs,fbs
+#3f7fbd,#bd3f7d,2026,5,,221,259,Pittsburgh,Virginia Tech,7.67,pbp,ACC,ACC,fbs,fbs
+#75807c,#f2f2f2,2024,4,,239,38,Baylor,Colorado,7.67,pbp,Big 12,Big 12,fbs,fbs
 #f0e8d6,#4c85c3,2019,2,,338,2309,Kennesaw State,Kent State,7.66,pbp,Big South,Mid-American,fcs,fbs
+#d2adae,#339969,2025,4,,309,2199,Louisiana,Eastern Michigan,7.66,pbp,Sun Belt,Mid-American,fbs,fbs
+#707987,#bd9fa4,2018,7,,145,8,Ole Miss,Arkansas,7.66,pbp,SEC,SEC,fbs,fbs
 #db93a2,#c8c6c2,2016,3,,120,2116,Maryland,UCF,7.66,pbp,Big Ten,American Athletic,fbs,fbs
-#5c81c6,#5d7088,2025,11,,150,41,Duke,UConn,7.66,pbp,ACC,FBS Independents,fbs,fbs
 #ce919e,#b7949a,2023,4,,167,113,New Mexico,Massachusetts,7.66,pbp,Mountain West,FBS Independents,fbs,fbs
 #da8f8f,#a4a4a4,2022,1,,158,77,Nebraska,Northwestern,7.66,pbp,Big Ten,Big Ten,fbs,fbs
-#d2adae,#339969,2025,4,,309,2199,Louisiana,Eastern Michigan,7.66,pbp,Sun Belt,Mid-American,fbs,fbs
-#3d75b8,#e6c6c7,2021,6,,2636,98,UTSA,Western Kentucky,7.65,pbp,Conference USA,Conference USA,fbs,fbs
-#cbbdb5,#3f647f,2016,3,,251,25,Texas(11),California,7.65,pbp,Big 12,Pac-12,fbs,fbs
-#359f7d,#3d75b8,2021,12,,5,2636,UAB,UTSA(15),7.65,pbp,Conference USA,Conference USA,fbs,fbs
-#3f89bd,#d17b7b,2017,1,,47,2439,Howard,UNLV,7.65,pbp,MEAC,Mountain West,fcs,fbs
-#44699b,#db93a2,2015,8,,213,120,Penn State,Maryland,7.65,pbp,Big Ten,Big Ten,fbs,fbs
+#5c81c6,#5d7088,2025,11,,150,41,Duke,UConn,7.66,pbp,ACC,FBS Independents,fbs,fbs
+#3d6bb7,#cc7a91,2025,7,,2426,218,Navy,Temple,7.66,pbp,American Athletic,American Athletic,fbs,fbs
 #345b9d,#c0437e,2021,4,,2229,2117,Florida International,Central Michigan,7.65,pbp,Conference USA,Mid-American,fbs,fbs
+#3f89bd,#d17b7b,2017,1,,47,2439,Howard,UNLV,7.65,pbp,MEAC,Mountain West,fcs,fbs
+#e6c6c7,#d37d7b,2025,14,,98,55,Western Kentucky,Jacksonville State,7.65,pbp,Conference USA,Conference USA,fbs,fbs
 #47c27c,#9785a6,2015,Bowls,valero alamo bowl,2483,2628,Oregon(19),TCU(7),7.65,pbp,Pac-12,Big 12,fbs,fbs
 #d98c8c,#3c7eb4,2024,13,,152,59,NC State,Georgia Tech,7.65,pbp,ACC,ACC,fbs,fbs
-#e6c6c7,#d37d7b,2025,14,,98,55,Western Kentucky,Jacksonville State,7.65,pbp,Conference USA,Conference USA,fbs,fbs
-#e9e1ce,#e6cab3,2018,Bowls,,142,197,Missouri,Oklahoma State,7.64,pbp,SEC,Big 12,fbs,fbs
-#85797a,#6e6e6e,2022,10,,326,2433,Texas State,UL Monroe,7.64,pbp,Sun Belt,Sun Belt,fbs,fbs
+#cbbdb5,#3f647f,2016,3,,251,25,Texas(11),California,7.65,pbp,Big 12,Pac-12,fbs,fbs
+#359f7d,#3d75b8,2021,12,,5,2636,UAB,UTSA(15),7.65,pbp,Conference USA,Conference USA,fbs,fbs
+#44699b,#db93a2,2015,8,,213,120,Penn State,Maryland,7.65,pbp,Big Ten,Big Ten,fbs,fbs
+#3d75b8,#e6c6c7,2021,6,,2636,98,UTSA,Western Kentucky,7.65,pbp,Conference USA,Conference USA,fbs,fbs
 #b6999d,#b48686,2018,9,,265,24,Washington State(14),Stanford(24),7.64,pbp,Pac-12,Pac-12,fbs,fbs
-#3f7fbd,#5c81c6,2019,6,,221,150,Pittsburgh,Duke,7.64,pbp,ACC,ACC,fbs,fbs
 #935531,#6f7cc9,2021,9,,189,2084,Bowling Green,Buffalo,7.64,pbp,Mid-American,Mid-American,fbs,fbs
-#dd9da6,#917e9c,2019,10,,2132,151,Cincinnati(17),East Carolina,7.64,pbp,American Athletic,American Athletic,fbs,fbs
-#d5a6af,#4c4c4c,2025,9,,164,2509,Rutgers,Purdue,7.64,legacy,Big Ten,Big Ten,fbs,fbs
 #e6dbb3,#9156c7,2023,12,,2026,256,App State,James Madison(18),7.64,pbp,Sun Belt,Sun Belt,fbs,fbs
+#85797a,#6e6e6e,2022,10,,326,2433,Texas State,UL Monroe,7.64,pbp,Sun Belt,Sun Belt,fbs,fbs
 #4abfc2,#4b83c3,2019,8,,324,290,Coastal Carolina,Georgia Southern,7.64,pbp,Sun Belt,Sun Belt,fbs,fbs
+#e9e1ce,#e6cab3,2018,Bowls,,142,197,Missouri,Oklahoma State,7.64,pbp,SEC,Big 12,fbs,fbs
+#dd9da6,#917e9c,2019,10,,2132,151,Cincinnati(17),East Carolina,7.64,pbp,American Athletic,American Athletic,fbs,fbs
 #76d198,#4c85c3,2015,4,,276,2309,Marshall,Kent State,7.64,pbp,Conference USA,Mid-American,fbs,fbs
+#3f7fbd,#5c81c6,2019,6,,221,150,Pittsburgh,Duke,7.64,pbp,ACC,ACC,fbs,fbs
+#d5a6af,#4c4c4c,2025,9,,164,2509,Rutgers,Purdue,7.64,legacy,Big Ten,Big Ten,fbs,fbs
+#4b83c3,#3d68b7,2024,10,,290,6,Georgia Southern,South Alabama,7.63,pbp,Sun Belt,Sun Belt,fbs,fbs
 #a0a0a0,#848484,2025,5,,52,258,Florida State(8),Virginia,7.63,pbp,ACC,ACC,fbs,fbs
+#75807c,#b5b5b5,2018,Bowls,academy sports + outdoors texas bowl,239,238,Baylor,Vanderbilt,7.63,pbp,Big 12,SEC,fbs,fbs
 #9785a6,#5d7193,2026,10,,2628,12,TCU,Arizona(24),7.63,pbp,Big 12,Big 12,fbs,fbs
 #9785a6,#3974ac,2022,Bowls,cfp semifinal at the vrbo fiesta bowl,2628,130,TCU(2),Michigan(3),7.63,pbp,Big 12,Big Ten,fbs,fbs
-#357a9e,#5d7088,2023,5,,328,41,Utah State,UConn,7.63,pbp,Mountain West,FBS Independents,fbs,fbs
-#75807c,#b5b5b5,2018,Bowls,academy sports + outdoors texas bowl,239,238,Baylor,Vanderbilt,7.63,pbp,Big 12,SEC,fbs,fbs
-#b7b7b8,#9785a6,2019,4,,2567,2628,SMU,TCU(25),7.63,pbp,American Athletic,Big 12,fbs,fbs
-#4b83c3,#3d68b7,2024,10,,290,6,Georgia Southern,South Alabama,7.63,pbp,Sun Belt,Sun Belt,fbs,fbs
-#359f7d,#4fb885,2024,14,,5,2429,UAB,Charlotte,7.63,pbp,American Athletic,American Athletic,fbs,fbs
-#e6c7b3,#d98c8c,2026,11,,183,152,Syracuse,NC State,7.63,pbp,ACC,ACC,fbs,fbs
-#707987,#ce919e,2025,Bowls,college football playoff quarterfinal at the allstate sugar bowl,145,61,Ole Miss(3),Georgia(6),7.63,pbp,SEC,SEC,fbs,fbs
-#5090c5,#57c78b,2018,12,,2226,249,Florida Atlantic,North Texas,7.63,pbp,Conference USA,Conference USA,fbs,fbs
 #f4f4f4,#848484,2020,9,,153,258,North Carolina(15),Virginia,7.63,pbp,ACC,ACC,fbs,fbs
-#3c73b2,#75807c,2023,13,,277,239,West Virginia,Baylor,7.62,pbp,Big 12,Big 12,fbs,fbs
-#6f92cf,#6b8bce,2016,8,,252,68,BYU,Boise State(14),7.62,pbp,FBS Independents,Mountain West,fbs,fbs
-#6e6e6e,#339a72,2019,2,,204,62,Oregon State,Hawai'i,7.62,pbp,Pac-12,Mountain West,fbs,fbs
-#345b9d,#e5c2b2,2023,8,,2229,2534,Florida International,Sam Houston,7.62,legacy,Conference USA,Conference USA,fbs,fbs
-#47c27c,#7f46c2,2023,7,,2483,264,Oregon(8),Washington(7),7.62,pbp,Pac-12,Pac-12,fbs,fbs
+#e6c7b3,#d98c8c,2026,11,,183,152,Syracuse,NC State,7.63,pbp,ACC,ACC,fbs,fbs
+#357a9e,#5d7088,2023,5,,328,41,Utah State,UConn,7.63,pbp,Mountain West,FBS Independents,fbs,fbs
+#5090c5,#57c78b,2018,12,,2226,249,Florida Atlantic,North Texas,7.63,pbp,Conference USA,Conference USA,fbs,fbs
+#b7b7b8,#9785a6,2019,4,,2567,2628,SMU,TCU(25),7.63,pbp,American Athletic,Big 12,fbs,fbs
+#707987,#ce919e,2025,Bowls,college football playoff quarterfinal at the allstate sugar bowl,145,61,Ole Miss(3),Georgia(6),7.63,pbp,SEC,SEC,fbs,fbs
+#359f7d,#4fb885,2024,14,,5,2429,UAB,Charlotte,7.63,pbp,American Athletic,American Athletic,fbs,fbs
 #d9c78e,#6388cb,2026,8,,349,202,Army,Tulsa,7.62,pbp,American Athletic,American Athletic,fbs,fbs
-#6f82cf,#af3a3a,2020,6,,57,245,Florida(4),Texas A&M(21),7.62,pbp,SEC,SEC,fbs,fbs
+#47c27c,#7f46c2,2023,7,,2483,264,Oregon(8),Washington(7),7.62,pbp,Pac-12,Pac-12,fbs,fbs
+#345b9d,#e5c2b2,2023,8,,2229,2534,Florida International,Sam Houston,7.62,legacy,Conference USA,Conference USA,fbs,fbs
+#6e6e6e,#339a72,2019,2,,204,62,Oregon State,Hawai'i,7.62,pbp,Pac-12,Mountain West,fbs,fbs
+#e0a3ae,#b9a0a5,2023,8,,254,30,Utah(14),USC(18),7.62,pbp,Pac-12,Pac-12,fbs,fbs
+#3c73b2,#75807c,2023,13,,277,239,West Virginia,Baylor,7.62,pbp,Big 12,Big 12,fbs,fbs
 #bc778f,#85797a,2024,3,,9,326,Arizona State,Texas State,7.62,legacy,Big 12,Sun Belt,fbs,fbs
+#6f82cf,#af3a3a,2020,6,,57,245,Florida(4),Texas A&M(21),7.62,pbp,SEC,SEC,fbs,fbs
 #f4f4f4,#d98c8c,2021,13,,153,152,North Carolina,NC State(24),7.62,pbp,ACC,ACC,fbs,fbs
 #b57f81,#d2adae,2015,12,,166,309,New Mexico State,Louisiana,7.62,pbp,Sun Belt,Sun Belt,fbs,fbs
 #39aa8c,#cc7a91,2020,7,,58,218,South Florida,Temple,7.62,pbp,American Athletic,American Athletic,fbs,fbs
-#e0a3ae,#b9a0a5,2023,8,,254,30,Utah(14),USC(18),7.62,pbp,Pac-12,Pac-12,fbs,fbs
-#576f8c,#339969,2024,10,,2649,2199,Toledo,Eastern Michigan,7.61,pbp,Mid-American,Mid-American,fbs,fbs
-#885caf,#9785a6,2022,14,dr pepper big 12 championship,2306,2628,Kansas State(13),TCU(3),7.61,pbp,Big 12,Big 12,fbs,fbs
-#e6ccb3,#ce919e,2016,5,,2633,61,Tennessee(11),Georgia(25),7.61,pbp,SEC,SEC,fbs,fbs
-#3d75b8,#ffffff,2024,7,,2636,242,UTSA,Rice,7.61,pbp,American Athletic,American Athletic,fbs,fbs
-#4e6192,#5d7088,2022,11,,2335,41,Liberty(19),UConn,7.61,pbp,FBS Independents,FBS Independents,fbs,fbs
-#6f82cf,#e9e1ce,2023,12,,57,142,Florida,Missouri(11),7.61,pbp,SEC,SEC,fbs,fbs
-#3e72b9,#4c85c3,2018,8,,2006,2309,Akron,Kent State,7.61,pbp,Mid-American,Mid-American,fbs,fbs
-#a75a7c,#a4a4a4,2025,13,,135,77,Minnesota,Northwestern,7.61,pbp,Big Ten,Big Ten,fbs,fbs
-#7b7b7b,#a4a4a4,2017,9,,127,77,Michigan State(16),Northwestern,7.61,pbp,Big Ten,Big Ten,fbs,fbs
+#6f92cf,#6b8bce,2016,8,,252,68,BYU,Boise State(14),7.62,pbp,FBS Independents,Mountain West,fbs,fbs
 #cc6666,#7b7b7b,2022,12,,84,127,Indiana,Michigan State,7.61,pbp,Big Ten,Big Ten,fbs,fbs
+#e6ccb3,#ce919e,2016,5,,2633,61,Tennessee(11),Georgia(25),7.61,pbp,SEC,SEC,fbs,fbs
+#576f8c,#339969,2024,10,,2649,2199,Toledo,Eastern Michigan,7.61,pbp,Mid-American,Mid-American,fbs,fbs
+#6f82cf,#e9e1ce,2023,12,,57,142,Florida,Missouri(11),7.61,pbp,SEC,SEC,fbs,fbs
+#885caf,#9785a6,2022,14,dr pepper big 12 championship,2306,2628,Kansas State(13),TCU(3),7.61,pbp,Big 12,Big 12,fbs,fbs
+#3d75b8,#ffffff,2024,7,,2636,242,UTSA,Rice,7.61,pbp,American Athletic,American Athletic,fbs,fbs
+#7b7b7b,#a4a4a4,2017,9,,127,77,Michigan State(16),Northwestern,7.61,pbp,Big Ten,Big Ten,fbs,fbs
+#3e72b9,#4c85c3,2018,8,,2006,2309,Akron,Kent State,7.61,pbp,Mid-American,Mid-American,fbs,fbs
+#4e6192,#5d7088,2022,11,,2335,41,Liberty(19),UConn,7.61,pbp,FBS Independents,FBS Independents,fbs,fbs
+#a75a7c,#a4a4a4,2025,13,,135,77,Minnesota,Northwestern,7.61,pbp,Big Ten,Big Ten,fbs,fbs
 #da8f8f,#f2f2f2,2019,2,,158,38,Nebraska(25),Colorado,7.6,pbp,Big Ten,Pac-12,fbs,fbs
 #7f46c2,#47c27c,2022,11,,264,2483,Washington(24),Oregon(6),7.6,pbp,Pac-12,Pac-12,fbs,fbs
 #519bc5,#339969,2015,1,,295,2199,Old Dominion,Eastern Michigan,7.6,pbp,Conference USA,Mid-American,fbs,fbs
-#f0e8d6,#e6ccb3,2024,11,,338,2638,Kennesaw State,UTEP,7.6,pbp,Conference USA,Conference USA,fbs,fbs
-#76d198,#5090c5,2019,8,,276,2226,Marshall,Florida Atlantic,7.6,pbp,Conference USA,Conference USA,fbs,fbs
 #ad9a9d,#d88a96,2019,6,,103,97,Boston College,Louisville,7.6,pbp,ACC,ACC,fbs,fbs
-#75807c,#9785a6,2019,11,,239,2628,Baylor(11),TCU,7.6,pbp,Big 12,Big 12,fbs,fbs
+#76d198,#5090c5,2019,8,,276,2226,Marshall,Florida Atlantic,7.6,pbp,Conference USA,Conference USA,fbs,fbs
+#f0e8d6,#e6ccb3,2024,11,,338,2638,Kennesaw State,UTEP,7.6,pbp,Conference USA,Conference USA,fbs,fbs
 #75807c,#bca0a5,2022,10,,239,201,Baylor,Oklahoma,7.6,pbp,Big 12,Big 12,fbs,fbs
-#cfbdbf,#6095ca,2022,6,,248,235,Houston,Memphis,7.6,pbp,American Athletic,American Athletic,fbs,fbs
 #d88a96,#ad9a9d,2022,5,,97,103,Louisville,Boston College,7.6,pbp,ACC,ACC,fbs,fbs
 #d6889a,#7b7b7b,2022,7,,275,127,Wisconsin,Michigan State,7.6,pbp,Big Ten,Big Ten,fbs,fbs
-#f2f2f2,#828282,2015,3,,38,36,Colorado,Colorado State,7.6,pbp,Pac-12,Mountain West,fbs,fbs
 #ce919e,#a75a7c,2025,Bowls,rate bowl,167,135,New Mexico,Minnesota,7.6,legacy,Mountain West,Big Ten,fbs,fbs
+#cfbdbf,#6095ca,2022,6,,248,235,Houston,Memphis,7.6,pbp,American Athletic,American Athletic,fbs,fbs
+#f2f2f2,#828282,2015,3,,38,36,Colorado,Colorado State,7.6,pbp,Pac-12,Mountain West,fbs,fbs
+#75807c,#9785a6,2019,11,,239,2628,Baylor(11),TCU,7.6,pbp,Big 12,Big 12,fbs,fbs
 #85797a,#cfa0a8,2026,5,,326,21,Texas State,San Diego State,7.6,pbp,Pac-12,Pac-12,fbs,fbs
 #a6999b,#885caf,2015,12,,66,2306,Iowa State,Kansas State,7.6,pbp,Big 12,Big 12,fbs,fbs
 #a6999b,#d98c8c,2021,11,,66,2641,Iowa State,Texas Tech,7.6,pbp,Big 12,Big 12,fbs,fbs
 #d2adae,#f4ebe0,2026,8,,309,2572,Louisiana,Southern Miss,7.59,pbp,Sun Belt,Sun Belt,fbs,fbs
-#d9c78e,#57c78b,2017,12,,349,249,Army,North Texas,7.59,pbp,FBS Independents,Conference USA,fbs,fbs
 #dd9da6,#c8c6c2,2020,12,,2132,2116,Cincinnati(7),UCF,7.59,pbp,American Athletic,American Athletic,fbs,fbs
-#d88a96,#7f46c2,2024,Bowls,tony the tiger sun bowl,97,264,Louisville,Washington,7.59,pbp,ACC,Big Ten,fbs,fbs
+#d9c78e,#57c78b,2017,12,,349,249,Army,North Texas,7.59,pbp,FBS Independents,Conference USA,fbs,fbs
 #e6ccb3,#3d75b8,2022,13,,2638,2636,UTEP,UTSA,7.59,pbp,Conference USA,Conference USA,fbs,fbs
+#4078be,#6989c7,2025,11,,2348,48,Louisiana Tech,Delaware,7.59,pbp,Conference USA,Conference USA,fbs,fbs
 #8e8e8e,#838383,2022,Bowls,barstool sports arizona bowl,195,2751,Ohio,Wyoming,7.59,pbp,Mid-American,Mountain West,fbs,fbs
 #3d75b8,#57c78b,2017,7,,2636,249,UTSA,North Texas,7.59,pbp,Conference USA,Conference USA,fbs,fbs
 #FFFFFF,#d17b7b,2016,4,,70,2439,Idaho,UNLV,7.59,pbp,Sun Belt,Mountain West,fbs,fbs
-#4078be,#6989c7,2025,11,,2348,48,Louisiana Tech,Delaware,7.59,pbp,Conference USA,Conference USA,fbs,fbs
+#d88a96,#7f46c2,2024,Bowls,tony the tiger sun bowl,97,264,Louisville,Washington,7.59,pbp,ACC,Big Ten,fbs,fbs
 #99a6b8,#85797a,2017,11,,2247,326,Georgia State,Texas State,7.59,legacy,Sun Belt,Sun Belt,fbs,fbs
-#da8f8f,#e7c8b6,2019,4,,158,356,Nebraska,Illinois,7.58,pbp,Big Ten,Big Ten,fbs,fbs
-#a6999b,#e6cab3,2018,6,,66,197,Iowa State,Oklahoma State(25),7.58,pbp,Big 12,Big 12,fbs,fbs
 #39aa8c,#3d6bb7,2025,12,,58,2426,South Florida(25),Navy,7.58,pbp,American Athletic,American Athletic,fbs,fbs
-#5d7088,#c24a54,2022,Bowls,taxslayer gator bowl,87,2579,Notre Dame(18),South Carolina(23),7.58,pbp,FBS Independents,SEC,fbs,fbs
+#a6999b,#e6cab3,2018,6,,66,197,Iowa State,Oklahoma State(25),7.58,pbp,Big 12,Big 12,fbs,fbs
+#da8f8f,#e7c8b6,2019,4,,158,356,Nebraska,Illinois,7.58,pbp,Big Ten,Big Ten,fbs,fbs
 #bc778f,#adb8c1,2017,11,,9,26,Arizona State,UCLA,7.58,pbp,Pac-12,Pac-12,fbs,fbs
-#345b9d,#f0e8d6,2024,13,,2229,338,Florida International,Kennesaw State,7.58,pbp,Conference USA,Conference USA,fbs,fbs
+#5d7088,#c24a54,2022,Bowls,taxslayer gator bowl,87,2579,Notre Dame(18),South Carolina(23),7.58,pbp,FBS Independents,SEC,fbs,fbs
 #5d7193,#f2f2f2,2017,6,,12,38,Arizona,Colorado,7.58,pbp,Pac-12,Pac-12,fbs,fbs
+#345b9d,#f0e8d6,2024,13,,2229,338,Florida International,Kennesaw State,7.58,pbp,Conference USA,Conference USA,fbs,fbs
 #6e6e6e,#3f78bc,2024,7,,204,2440,Oregon State,Nevada,7.58,pbp,Pac-12,Mountain West,fbs,fbs
 #4abfc2,#99a6b8,2018,9,,324,2247,Coastal Carolina,Georgia State,7.58,pbp,Sun Belt,Sun Belt,fbs,fbs
 #d37d7b,#e5c2b2,2023,5,,55,2534,Jacksonville State,Sam Houston,7.57,pbp,Conference USA,Conference USA,fbs,fbs
